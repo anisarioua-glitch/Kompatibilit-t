@@ -1,0 +1,37 @@
+name: Drive-Sync
+
+# Holt neue/geänderte Anleitungen aus dem Google-Drive-Ordner "github-sync"
+# und legt sie ins Repo: index.html -> Hauptverzeichnis, alle anderen .html -> anleitungen/
+on:
+  schedule:
+    - cron: "17 * * * *"   # jede Stunde
+  workflow_dispatch:        # manuell ueber "Run workflow"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: gdown installieren
+        run: pip install gdown
+      - name: Drive-Ordner laden
+        run: gdown --folder "https://drive.google.com/drive/folders/1zbgCgWgsuxj14ItCH-1feHivnbJPqww4" -O sync --remaining-ok
+      - name: Dateien einsortieren
+        run: |
+          mkdir -p anleitungen
+          find sync -type f -name "*.html" | while read f; do
+            n=$(basename "$f")
+            if [ "$n" = "index.html" ]; then cp "$f" index.html; else cp "$f" "anleitungen/$n"; fi
+          done
+      - name: Commit
+        run: |
+          git config user.name "drive-sync"
+          git config user.email "drive-sync@users.noreply.github.com"
+          git add index.html anleitungen
+          git diff --cached --quiet || (git commit -m "Sync aus Google Drive" && git push)
