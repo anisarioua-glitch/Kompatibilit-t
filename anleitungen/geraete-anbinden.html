@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Schritt für Schritt: So verbinden Sie Wechselrichter, Batterie, Smart Meter, Wallbox und E-Auto mit thermondo smart.">
+<title>Geräte anbinden – thermondo smart</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
+<style>
+
+:root{
+  --red:#E3000F; --red-hover:#B8000C; --red-tint:#FDE8E9;
+  --black:#000000; --white:#FFFFFF;
+  --ink:#000000; --ink-2:#3D3D3D; --muted:#6E6E6E;
+  --bg:#FFFFFF; --surface:#FFFFFF; --soft:#F4F4F4; --line:#E2E2E2;
+  --hero-bg:#000000; --hero-ink:#FFFFFF; --hero-muted:#A8A8A8; --hero-field:#FFFFFF; --hero-field-ink:#000000;
+  --shadow:0 24px 60px -24px rgba(0,0,0,.45);
+  --font:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --red:#FF2B38; --red-hover:#FF5A64; --red-tint:#3A0A0E;
+  --ink:#FFFFFF; --ink-2:#D2D2D2; --muted:#9A9A9A;
+  --bg:#000000; --surface:#0F0F0F; --soft:#171717; --line:#2A2A2A;
+  --hero-bg:#0F0F0F; --hero-field:#000000; --hero-field-ink:#FFFFFF;
+  --shadow:0 24px 60px -24px rgba(0,0,0,.9);
+}}
+:root[data-theme="dark"]{
+  --red:#FF2B38; --red-hover:#FF5A64; --red-tint:#3A0A0E;
+  --ink:#FFFFFF; --ink-2:#D2D2D2; --muted:#9A9A9A;
+  --bg:#000000; --surface:#0F0F0F; --soft:#171717; --line:#2A2A2A;
+  --hero-bg:#0F0F0F; --hero-field:#000000; --hero-field-ink:#FFFFFF;
+  --shadow:0 24px 60px -24px rgba(0,0,0,.9);
+}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 150px);-webkit-text-size-adjust:100%}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0}
+button{font:inherit;color:inherit}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:clamp(16px,4vw,40px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- header ---------- */
+.top{background:var(--hero-bg);color:var(--hero-ink)}
+.top__bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:22px}
+.logo{height:28px;width:auto;display:block;color:var(--white)}
+.logo > path{fill:var(--red)}
+.top__product{font-size:14px;font-weight:600;color:var(--hero-ink);border:1px solid rgba(255,255,255,.28);padding:6px 12px;border-radius:999px;display:inline-flex;align-items:center;gap:8px}
+.top__product::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red)}
+
+/* ---------- hero ---------- */
+.hero{background:var(--hero-bg);color:var(--hero-ink);position:relative;z-index:35;padding-block:clamp(36px,7vw,88px) clamp(56px,8vw,104px)}
+.hero__clip{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.hero__ring{position:absolute;right:clamp(-260px,-14vw,-120px);top:50%;width:clamp(380px,48vw,680px);aspect-ratio:1;transform:translateY(-50%);pointer-events:none}
+.hero__ring circle{fill:none;stroke:var(--red);stroke-width:62;stroke-dasharray:1000;stroke-dashoffset:0;transform-origin:center;transform:rotate(-90deg)}
+.hero__ring .r2{stroke:rgba(255,255,255,.07);stroke-width:1}
+@media (prefers-reduced-motion:no-preference){
+  .hero__ring circle.r1{animation:draw 1.4s var(--ease) .15s both}
+  @keyframes draw{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+}
+.hero__inner{position:relative;max-width:760px}
+.hero h1{font-size:clamp(34px,6.2vw,72px);line-height:1;font-weight:800;letter-spacing:-.035em}
+.hero__lede{margin-top:20px;font-size:clamp(16px,1.6vw,19px);color:var(--hero-muted);max-width:52ch}
+.hero__lede b{color:var(--hero-ink);font-weight:600}
+
+
+.top__right{display:flex;align-items:center;gap:10px}
+.mode{display:inline-flex;padding:3px;border-radius:999px;border:1px solid rgba(255,255,255,.28);gap:2px}
+.mode button{border:0;background:transparent;color:var(--hero-muted);display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;padding:6px 11px;border-radius:999px;cursor:pointer}
+.mode button:hover{color:var(--hero-ink)}
+.mode button[aria-checked="true"]{background:var(--white);color:#000}
+.mode svg{flex:none}
+@media (max-width:640px){.mode button span{display:none}.mode button{padding:7px}.top__product{display:none}}
+footer .logo > path{fill:var(--red)}
+
+.hero{padding-block:clamp(32px,6vw,72px) clamp(48px,7vw,88px)}
+.hero h1{font-size:clamp(32px,5.6vw,64px)}
+.back{display:inline-flex;align-items:center;gap:8px;color:var(--hero-muted);text-decoration:none;font-size:14.5px;font-weight:600;margin-bottom:22px}
+.back:hover{color:var(--hero-ink)}
+.hero__chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.hero__chips span{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:5px 12px;font-size:14px;color:var(--hero-ink)}
+
+section.block{padding-block:clamp(36px,5vw,56px) 0}
+.block__head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;margin-bottom:18px}
+.block__head h2{font-size:clamp(22px,2.6vw,28px)}
+.block__head p{color:var(--muted);font-size:15px;max-width:60ch}
+
+/* prerequisites */
+.checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.check{display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:16px;background:var(--soft);cursor:pointer;border:1.5px solid transparent;transition:border-color .15s,background .15s}
+.check input{position:absolute;opacity:0;pointer-events:none}
+.check__box{flex:none;width:26px;height:26px;border-radius:8px;border:2px solid var(--muted);display:grid;place-items:center;color:transparent;transition:all .15s;margin-top:1px}
+.check input:checked ~ .check__box{background:var(--red);border-color:var(--red);color:#fff}
+.check input:focus-visible ~ .check__box{outline:3px solid var(--red);outline-offset:2px}
+.check:has(input:checked){border-color:var(--red);background:var(--red-tint)}
+.check b{display:block;font-size:16px}
+.check span.t{font-size:14.5px;color:var(--ink-2)}
+.ready{margin-top:12px;font-size:15px;font-weight:600;display:flex;align-items:center;gap:10px;color:var(--muted)}
+.ready.ok{color:var(--ink)}
+.ready.ok::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--red)}
+
+/* overview */
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;counter-reset:f;border-top:2px solid var(--ink)}
+.flow li{counter-increment:f;padding:18px 18px 18px 0;position:relative;border-bottom:1px solid var(--line)}
+.flow li::before{content:counter(f);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:800;font-size:14px;margin-bottom:10px}
+.flow li b{display:block;font-size:16px}
+.flow li span{font-size:14.5px;color:var(--ink-2)}
+
+/* device guide */
+.picker{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.picker::-webkit-scrollbar{display:none}
+.pick{flex:none;display:inline-flex;align-items:center;gap:10px;border:1.5px solid var(--line);background:var(--surface);border-radius:14px;padding:12px 16px 12px 12px;cursor:pointer;font-weight:700;font-size:15.5px;transition:all .15s}
+.pick:hover{border-color:var(--ink)}
+.pick__ico{width:36px;height:36px;border-radius:10px;background:var(--soft);display:grid;place-items:center;flex:none}
+.pick__ico svg{width:20px;height:20px}
+.pick small{display:block;font-weight:600;font-size:12.5px;color:var(--muted)}
+.pick[aria-selected="true"]{border-color:var(--red);background:var(--red-tint)}
+.pick[aria-selected="true"] .pick__ico{background:var(--red);color:#fff}
+.pick[aria-selected="true"] small{color:var(--red)}
+
+.guide{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;margin-top:22px;align-items:start}
+@media (max-width:900px){.guide{grid-template-columns:1fr}}
+.guide__head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:6px}
+.guide__head h3{font-size:24px}
+.progress{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--muted)}
+.bar{width:140px;height:8px;border-radius:999px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--red);transition:width .25s var(--ease)}
+.steps{list-style:none;margin:16px 0 0;padding:0}
+.st{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:16px;align-items:start;padding:18px 0;border-top:1px solid var(--line)}
+.st:last-child{border-bottom:1px solid var(--line)}
+.st__n{width:40px;height:40px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font-weight:800;transition:all .15s}
+.st.done .st__n{background:var(--red);border-color:var(--red);color:#fff}
+.st.done .st__txt b{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px}
+.st__txt b{display:block;font-size:17px;line-height:1.3}
+.st__txt p{margin-top:4px;color:var(--ink-2);font-size:15px;max-width:62ch}
+.ui{display:inline-flex;align-items:center;gap:5px;font-weight:700;font-size:14px;background:var(--soft);border:1px solid var(--line);border-radius:7px;padding:1px 8px;white-space:nowrap}
+.done-btn{border:1.5px solid var(--line);background:var(--surface);border-radius:10px;padding:8px 12px;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap}
+.done-btn:hover{border-color:var(--ink)}
+.st.done .done-btn{border-color:var(--red);color:var(--red)}
+.finish{margin-top:18px;padding:18px;border-radius:14px;background:var(--ink);color:var(--bg);display:none;gap:14px;align-items:center}
+.finish.on{display:flex}
+.finish b{display:block;font-size:17px}
+.finish span{font-size:14.5px;opacity:.8}
+.finish button{margin-left:auto;border:0;background:var(--red);color:#fff;border-radius:10px;padding:10px 14px;font-weight:700;cursor:pointer;white-space:nowrap}
+.reset{margin-top:12px;border:0;background:none;color:var(--muted);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:14px;padding:0}
+
+.notes{display:grid;gap:12px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 20px)}
+.note{border-radius:14px;padding:16px;background:var(--soft);font-size:15px;color:var(--ink-2)}
+.note b{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:15px;margin-bottom:4px}
+.note b::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--muted);flex:none}
+.note--wichtig{background:var(--red-tint)}
+.note--wichtig b::before,.note--achtung b::before{background:var(--red)}
+.note--achtung{background:var(--red-tint);border:1.5px solid var(--red)}
+.note a{font-weight:700}
+
+/* dashboard */
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{border-radius:16px;padding:22px;background:var(--soft)}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{color:var(--ink-2);font-size:15px}
+.status{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:700;font-size:14.5px;background:var(--surface);border-radius:999px;padding:6px 14px 6px 10px}
+.status::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px var(--red-tint)}
+.tarif{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.tarif label{font-size:13.5px;font-weight:600;color:var(--muted);display:grid;gap:4px}
+.tarif select,.tarif input{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:9px 10px;width:100%}
+.tarif__out{margin-top:14px;padding:14px 16px;border-radius:12px;background:var(--surface);border-left:4px solid var(--red);font-size:15.5px}
+.tarif__out b{font-weight:800}
+@media (max-width:520px){.tarif{grid-template-columns:1fr 1fr}.tarif label:first-child{grid-column:1/-1}}
+
+.faq{border-top:2px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:18px 4px;font-weight:700;font-size:17px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";margin-left:auto;width:10px;height:10px;border-right:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:rotate(45deg);transition:transform .2s;flex:none}
+.faq details[open] summary::after{transform:rotate(-135deg)}
+.faq summary .q{width:30px;height:30px;border-radius:50%;background:var(--red-tint);color:var(--red);display:grid;place-items:center;font-weight:800;flex:none}
+.faq .a{padding:0 4px 18px 48px;color:var(--ink-2);max-width:70ch}
+
+.cta{background:var(--hero-bg);color:var(--hero-ink);margin-top:clamp(48px,6vw,72px)}
+.cta__inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding-block:clamp(36px,5vw,56px)}
+.cta h2{font-size:clamp(22px,2.8vw,32px)}
+.cta p{color:var(--hero-muted);margin-top:8px;max-width:52ch}
+.cta__btns{display:flex;flex-wrap:wrap;gap:10px}
+.cta a{text-decoration:none;font-weight:700;padding:14px 20px;border-radius:12px;white-space:nowrap}
+.cta a.p{background:var(--red);color:#fff}
+.cta a.p:hover{background:var(--red-hover)}
+.cta a.s{border:1px solid rgba(255,255,255,.35);color:var(--hero-ink)}
+.cta a.s:hover{border-color:#fff}
+footer{padding-block:22px 34px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
+footer .logo{height:18px;color:var(--ink)}
+@media print{.top,.cta,.picker,.done-btn,.reset,.mode{display:none!important}.hero{background:none;color:#000}.hero__clip{display:none}}
+.iph__head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;margin-bottom:16px}
+.iph__head h2{font-size:clamp(22px,2.6vw,28px)}
+.iph__head p{color:var(--muted);font-size:15px;max-width:60ch}
+.iph__tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.iph__tabs::-webkit-scrollbar{display:none}
+.iph__tabs button{flex:none;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:9px 16px;font:inherit;font-weight:700;font-size:14.5px;cursor:pointer;white-space:nowrap}
+.iph__tabs button small{font-weight:600;font-size:12px;color:var(--muted);margin-left:4px}
+.iph__tabs button:hover{border-color:var(--ink)}
+.iph__tabs button[aria-selected="true"]{background:var(--red-tint);border-color:var(--red)}
+.iph__tabs button[aria-selected="true"] small{color:var(--red)}
+.iph__panel{margin-top:14px;background:var(--soft);border-radius:16px;padding:18px 20px}
+.iph__steps{margin:0;padding:0;list-style:none;counter-reset:ip;display:grid;gap:10px}
+.iph__steps li{counter-increment:ip;position:relative;padding-left:38px;font-size:15.5px;color:var(--ink-2);min-height:26px;line-height:1.55}
+.iph__steps li::before{content:counter(ip);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center}
+.iph__steps b,.iph__list b{color:var(--ink)}
+.iph__list{margin:0;padding-left:20px;display:grid;gap:8px;font-size:15.5px;color:var(--ink-2)}
+.iph__links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.iph__link{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:12px;padding:9px 14px 9px 9px;font-weight:700;font-size:14.5px}
+.iph__link:hover{border-color:var(--ink)}
+.iph__link small{display:block;font-weight:500;font-size:12.5px;color:var(--muted)}
+.iph__ic{flex:none;width:34px;height:34px;border-radius:9px;background:var(--red);color:#fff;display:grid;place-items:center;font-size:14px}
+.iph__link--store .iph__ic{background:var(--ink);color:var(--bg)}
+.iph__tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:12px}
+.iph__tips div{border:1.5px solid var(--line);border-radius:14px;padding:14px 16px}
+.iph__tips b{display:block;margin-bottom:4px}
+.iph__tips span{font-size:14.5px;color:var(--ink-2)}
+
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__bar">
+    <svg class="logo" viewBox="0 0 858 155" role="img" aria-label="thermondo" xmlns="http://www.w3.org/2000/svg"><title>thermondo</title><path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M0,77.5C0,34.8,34.8,0,77.7,0C120.3,0,155,34.8,155,77.5c0,42.7-34.8,77.5-77.7,77.5C34.7,155,0,120.2,0,77.5z M77.7,26.5c-28.2,0-51.2,22.9-51.2,51s22.8,51,50.9,51c28.2,0,51.2-22.9,51.2-51S105.7,26.5,77.7,26.5"></path><g transform="translate(193.9103,31.9007)"><path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M47.5,73.1v15.7H35c-14.4,0-23.2-8.8-23.2-23.3V37.7H0v-3.8L25.8,6.5h3.4v17h18v14.2H29.5v25.5c0,6.3,3.6,9.9,10.1,9.9H47.5z M120.1,88.8h-17.7V52.1c0-9.8-3.5-14.6-11.4-14.6c-8.8,0-14.7,6.4-14.7,17v34.3H58.7V0h17.7v29.6c5-4.7,11.9-7.6,19.7-7.6c14.8,0,24,10.5,24,27.2V88.8z M245.8,23.2v16.7h-7.7c-9.9,0-13.9,4.4-13.9,15.1v33.9h-17.7V23.5h11.3l3.1,8c4.7-5.8,10.6-8.4,18.9-8.4H245.8z M353.4,47.9v41h-17.7v-38c0-8.7-3.4-13.3-9.8-13.3c-7.9,0-12.6,5.8-12.6,16v35.3h-17.2v-38c0-8.7-3.3-13.3-9.6-13.3c-8,0-12.8,5.8-12.8,16v35.3h-17.7V23.5h12.3l3.3,8.1c4.6-5.8,11.8-9.6,19.5-9.6c8.3,0,15.2,3.9,19,10.4c4.5-6.3,11.9-10.4,20.2-10.4C343.9,22,353.4,32.6,353.4,47.9L353.4,47.9z M362.8,56.2c0-19.8,15.1-34.5,35.3-34.5c20.1,0,35.3,14.7,35.3,34.5c0,19.7-15.2,34.5-35.3,34.5C377.9,90.7,362.8,75.9,362.8,56.2L362.8,56.2z M415.5,56.2c0-10.6-7.2-17.9-17.4-17.9c-10.2,0-17.4,7.3-17.4,17.9c0,10.6,7.2,17.9,17.4,17.9C408.3,74.1,415.5,66.8,415.5,56.2L415.5,56.2z M504.3,49.3v39.6h-17.7V52.1c0-9.9-3.7-14.6-11.4-14.6c-9.1,0-14.7,6.5-14.7,17v34.3h-17.7V23.5H455l3.4,8.1c4.9-5.9,12.7-9.6,21.6-9.6C495,22,504.3,32.7,504.3,49.3L504.3,49.3z M583.3,0v88.8h-13l-2.1-5.4c-5.5,4.7-12.5,7.4-20.5,7.4c-19.8,0-34.3-14.8-34.3-34.6c0-19.8,14.5-34.5,34.3-34.5c6.7,0,12.9,2,17.9,5.4V0L583.3,0z M567,56.2c0-10.2-7.5-17.9-17.8-17.9c-10.3,0-17.8,7.6-17.8,17.9c0,10.3,7.5,17.9,17.8,17.9C559.4,74.1,567,66.4,567,56.2L567,56.2z M592.9,56.2c0-19.8,15.1-34.5,35.3-34.5c20.1,0,35.3,14.7,35.3,34.5c0,19.7-15.2,34.5-35.3,34.5C607.9,90.7,592.9,75.9,592.9,56.2L592.9,56.2z M645.6,56.2c0-10.6-7.2-17.9-17.4-17.9c-10.2,0-17.4,7.3-17.4,17.9c0,10.6,7.2,17.9,17.4,17.9C638.3,74.1,645.6,66.8,645.6,56.2L645.6,56.2z M175.5,68.9c-2.8,3.8-7.4,6-12.8,6c-8.6,0-14.4-4.9-16-13.8h49.4c0.2-1.7,0.3-3.5,0.3-5.2c0-18.8-13.8-34.3-33.8-34.3c-19.4,0-33.9,14.8-33.9,34.5c0,19.6,14.6,34.5,33.9,34.5c14.6,0,26.7-8.4,31.8-21.8H175.5z M162.7,36.8c7.9,0,13.7,4.3,16.2,12.3h-31.6C149.3,41.3,154.8,36.8,162.7,36.8L162.7,36.8z"></path></g></svg>
+    <div class="top__right">
+      <span class="top__product">thermondo smart</span>
+      <div class="mode" role="radiogroup" aria-label="Darstellung">
+        <button type="button" role="radio" data-mode="light" aria-checked="false" title="Hell"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"></path></svg><span>Hell</span></button>
+        <button type="button" role="radio" data-mode="dark" aria-checked="false" title="Dunkel"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg><span>Dunkel</span></button>
+        <button type="button" role="radio" data-mode="auto" aria-checked="false" title="Wie Gerät"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="4.5" width="18" height="12" rx="2"></rect><path d="M8.5 20h7M12 16.5V20"></path></svg><span>Auto</span></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="h1">
+  <div class="hero__clip" aria-hidden="true"><svg class="hero__ring" viewBox="0 0 400 400"><circle class="r2" cx="200" cy="200" r="198"></circle><circle class="r1" cx="200" cy="200" r="159" pathLength="1000"></circle></svg></div>
+  <div class="wrap">
+    <div class="hero__inner">
+      <a class="back" href="../index.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"></path></svg>Zur Kompatibilitätsliste</a>
+      <h1 id="h1">Geräte mit thermondo smart verbinden</h1>
+      <p class="hero__lede">Binden Sie Wechselrichter, Batterie, Wallbox, E-Auto, Smart Plugs und Energiemessgeräte selbst in der thermondo-App ein. Diese Anleitung erklärt den Ablauf allgemein; für viele Geräte gibt es zusätzlich eine eigene Anleitung.</p>
+      <div class="hero__chips"><span>Dauer: wenige Minuten pro Gerät</span><span>In der thermondo-App</span><span>Stand: Q3/2025</span></div>
+    </div>
+  </div>
+</section>
+
+<main>
+  <section class="wrap block" aria-labelledby="preTitle">
+    <div class="block__head"><h2 id="preTitle">Bevor Sie starten</h2><p>Haken Sie ab, was schon erledigt ist.</p></div>
+    <div class="checks" id="checks">
+      <label class="check"><input type="checkbox" data-pre="app"><span class="check__box">✓</span><span><b>thermondo-App installiert</b><span class="t">Auf Smartphone oder Tablet, für iOS oder Android.</span></span></label>
+      <label class="check"><input type="checkbox" data-pre="login"><span class="check__box">✓</span><span><b>Zugangsdaten zur Hand</b><span class="t">Ihre Anmeldedaten als thermondo-Kunde.</span></span></label>
+      <label class="check"><input type="checkbox" data-pre="config"><span class="check__box">✓</span><span><b>Gerät richtig eingerichtet</b><span class="t">Mit dem Netzwerk verbunden (z. B. per LAN), IP-Adresse bekannt, bei Bedarf Modbus TCP mit korrekter Modbus-Adresse aktiviert.</span></span></label>
+      <label class="check"><input type="checkbox" data-pre="net"><span class="check__box">✓</span><span><b>Alles im selben Netzwerk</b><span class="t">Energiemanager und Gerät müssen sich im selben Heimnetz befinden.</span></span></label>
+    </div>
+    <p class="ready" id="ready">0 von 4 erledigt</p>
+  </section>
+
+  <section class="wrap block" aria-labelledby="flowTitle">
+    <div class="block__head"><h2 id="flowTitle">Arbeitsschritte im Überblick</h2></div>
+    <ol class="flow">
+      <li><b>Gerät einrichten</b><span>Gerät konfigurieren und die IP-Adresse ermitteln.</span></li>
+      <li><b>Netzwerk vorbereiten</b><span>Modbus TCP aktivieren oder das Gerät ins Heimnetz einbinden und die richtige Modbus-Adresse vergeben.</span></li>
+      <li><b>In der App hinzufügen</b><span>Gerät in der thermondo-App anlegen und konfigurieren.</span></li>
+      <li><b>Verbindung prüfen</b><span>Im Dashboard kontrollieren, ob das Gerät als „verbunden“ angezeigt wird.</span></li>
+    </ol>
+  </section>
+
+  <section class="wrap block" id="anleitung" aria-labelledby="guideTitle">
+    <div class="block__head"><h2 id="guideTitle">Welches Gerät möchten Sie verbinden?</h2><p>Wählen Sie die Geräteart. Sie sehen die Schritte in der App und können sie abhaken.</p></div>
+    <div class="picker" id="picker" role="tablist" aria-label="Geräteart"></div>
+    <div class="guide" id="guide"></div>
+  </section>
+
+  
+
+  <section class="wrap block iph" id="ip-hilfe" aria-labelledby="iphTitle">
+  <div class="iph__head"><h2 id="iphTitle">So finden Sie die IP-Adresse eines Geräts</h2><p>Für jede Einbindung brauchen Sie die IP-Adresse des Geräts. Wählen Sie den Weg, der für Sie am einfachsten ist.</p></div>
+  <div class="iph__tabs" role="tablist" aria-label="Wege zur IP-Adresse">
+    <button type="button" role="tab" aria-selected="true" data-iph="app">thermondo-App <small>am einfachsten</small></button>
+    <button type="button" role="tab" aria-selected="false" data-iph="fritz">FRITZ!Box</button>
+    <button type="button" role="tab" aria-selected="false" data-iph="router">Andere Router</button>
+    <button type="button" role="tab" aria-selected="false" data-iph="scan">Scanner-App</button>
+  </div>
+  <div class="iph__panel" data-p="app" role="tabpanel">
+    <ol class="iph__steps"><li>Öffnen Sie in der thermondo-App das Gerät, das Sie anlegen.</li><li>Tippen Sie neben <b>„IP des Geräts“</b> auf <b>„IP suchen“</b>. Die Suche dauert bis zu einer Minute.</li><li>Die App zeigt alle Geräte im Heimnetz mit Name und IP. Wählen Sie den passenden Eintrag, z. B. „MX400…“, „SDongle…“ oder „Fronius…“.</li></ol>
+  </div>
+  <div class="iph__panel" data-p="fritz" role="tabpanel" hidden>
+    <ol class="iph__steps"><li>Öffnen Sie im Browser <b>fritz.box</b> und melden Sie sich an.</li><li>Gehen Sie zu <b>Heimnetz → Netzwerk</b> (bei neueren Versionen auch <b>Heimnetz → Mesh</b>).</li><li>Suchen Sie Ihr Gerät in der Liste. Die IP-Adresse steht in derselben Zeile.</li><li>Tipp: Über den Stift neben dem Gerät aktivieren Sie <b>„Diesem Netzwerkgerät immer die gleiche IPv4-Adresse zuweisen“</b> und klicken auf <b>„Übernehmen“</b>.</li></ol>
+    <div class="iph__links"><a class="iph__link" href="https://www.youtube.com/watch?v=FCzZAPUiDYc" target="_blank" rel="noopener"><span class="iph__ic">▶</span><span>Video: Mit der FRITZ!Box verbundene Geräte erkennen<small>YouTube, öffnet in neuem Tab</small></span></a></div>
+  </div>
+  <div class="iph__panel" data-p="router" role="tabpanel" hidden>
+    <ol class="iph__steps"><li>Öffnen Sie die Oberfläche Ihres Routers im Browser. Die Adresse steht meist auf dem Aufkleber am Router, z. B. <b>speedport.ip</b>, <b>192.168.0.1</b> oder <b>192.168.2.1</b>.</li><li>Melden Sie sich mit dem Router-Passwort an.</li><li>Unter <b>„Heimnetz“</b>, <b>„Netzwerk“</b> oder <b>„Verbundene Geräte“</b> sehen Sie alle Geräte mit ihrer IP-Adresse.</li></ol>
+    <div class="iph__links"><a class="iph__link" href="https://www.youtube.com/results?search_query=Router+verbundene+Ger%C3%A4te+IP-Adresse+finden" target="_blank" rel="noopener"><span class="iph__ic">▶</span><span>Videos: Geräteliste im Router finden<small>YouTube-Suche, öffnet in neuem Tab</small></span></a></div>
+  </div>
+  <div class="iph__panel" data-p="scan" role="tabpanel" hidden>
+    <ol class="iph__steps"><li>Installieren Sie eine Netzwerk-Scanner-App wie <b>„Fing“</b> (iOS und Android).</li><li>Verbinden Sie Ihr Handy mit Ihrem WLAN zu Hause und starten Sie den Scan.</li><li>Die App zeigt alle Geräte mit IP-Adresse und oft auch den Hersteller.</li></ol>
+    <div class="iph__links"><a class="iph__link iph__link--store" href="https://apps.apple.com/de/app/fing-netzwerk-scanner/id430921107" target="_blank" rel="noopener"><span class="iph__ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span><span>Fing für iPhone<small>App Store</small></span></a><a class="iph__link iph__link--store" href="https://play.google.com/store/apps/details?id=com.overlook.android.fing" target="_blank" rel="noopener"><span class="iph__ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span><span>Fing für Android<small>Google Play</small></span></a><a class="iph__link" href="https://www.youtube.com/results?search_query=Fing+App+Ger%C3%A4te+im+WLAN+IP-Adresse" target="_blank" rel="noopener"><span class="iph__ic">▶</span><span>Videos: So funktioniert Fing<small>YouTube-Suche, öffnet in neuem Tab</small></span></a></div>
+  </div>
+  <div class="iph__tips">
+    <div><b>Welcher Eintrag ist mein Gerät?</b><span>Achten Sie auf Hersteller oder Modell im Namen. Unsicher? Schalten Sie das Gerät kurz aus: Der Eintrag, der verschwindet, ist Ihr Gerät. Auch die MAC-Adresse vom Typenschild hilft beim Vergleichen.</span></div>
+    <div><b>Feste IP-Adresse vergeben</b><span>Reservieren Sie im Router eine feste IP-Adresse für das Gerät. Dann bleibt die Verbindung auch nach einem Router-Neustart bestehen.</span></div>
+  </div>
+</section>
+
+<section class="wrap block" id="hilfe" aria-labelledby="faqTitle">
+    <div class="block__head"><h2 id="faqTitle">Gerät nicht verbunden?</h2><p>Prüfen Sie Konfiguration und Verbindung. Das sind die häufigsten Ursachen:</p></div>
+    <div class="faq">
+      <details><summary><span class="q">1</span>Das Gerät selbst ist falsch eingerichtet</summary><p class="a">Kontrollieren Sie die Einstellungen am Gerät: Netzwerkverbindung, aktiviertes Modbus TCP und die richtige Modbus-Adresse. Gerätespezifische Hinweise finden Sie in der App über den Link „Installationsanleitung“.</p></details>
+      <details><summary><span class="q">2</span>Die IP-Adresse stimmt nicht</summary><p class="a">Nutzen Sie in der App „IP suchen“ und wählen Sie das Gerät mit dem passenden Namen. Bei manueller Eingabe die Adresse genau mit der im Gerät oder Router vergleichen.</p></details>
+      <details><summary><span class="q">3</span>Der Wechselrichter ist nachts nicht erreichbar</summary><p class="a">Manche Wechselrichter schalten nachts ab und sind dann nicht mehr über LAN erreichbar. Schalten Sie in diesem Fall den Nachtmodus aus (z. B. bei Fronius).</p></details>
+    </div>
+  </section>
+</main>
+
+<section class="cta">
+  <div class="wrap cta__inner">
+    <div><h2>Passt Ihr Gerät zu thermondo smart?</h2><p>In der Kompatibilitätsliste sehen Sie alle unterstützten Geräte und die passende Anleitung.</p></div>
+    <div class="cta__btns"><a class="p" href="../index.html">Zur Kompatibilitätsliste</a><a class="s" href="../index.html#melden">Gerät nicht dabei? Melden</a><a class="s" href="https://service.thermondo.de/s/" target="_blank" rel="noopener">Kundenservice</a></div>
+  </div>
+</section>
+<div class="wrap"><footer><svg class="logo" viewBox="0 0 858 155" role="img" aria-label="thermondo" xmlns="http://www.w3.org/2000/svg"><title>thermondo</title><path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M0,77.5C0,34.8,34.8,0,77.7,0C120.3,0,155,34.8,155,77.5c0,42.7-34.8,77.5-77.7,77.5C34.7,155,0,120.2,0,77.5z M77.7,26.5c-28.2,0-51.2,22.9-51.2,51s22.8,51,50.9,51c28.2,0,51.2-22.9,51.2-51S105.7,26.5,77.7,26.5"></path><g transform="translate(193.9103,31.9007)"><path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M47.5,73.1v15.7H35c-14.4,0-23.2-8.8-23.2-23.3V37.7H0v-3.8L25.8,6.5h3.4v17h18v14.2H29.5v25.5c0,6.3,3.6,9.9,10.1,9.9H47.5z M120.1,88.8h-17.7V52.1c0-9.8-3.5-14.6-11.4-14.6c-8.8,0-14.7,6.4-14.7,17v34.3H58.7V0h17.7v29.6c5-4.7,11.9-7.6,19.7-7.6c14.8,0,24,10.5,24,27.2V88.8z M245.8,23.2v16.7h-7.7c-9.9,0-13.9,4.4-13.9,15.1v33.9h-17.7V23.5h11.3l3.1,8c4.7-5.8,10.6-8.4,18.9-8.4H245.8z M353.4,47.9v41h-17.7v-38c0-8.7-3.4-13.3-9.8-13.3c-7.9,0-12.6,5.8-12.6,16v35.3h-17.2v-38c0-8.7-3.3-13.3-9.6-13.3c-8,0-12.8,5.8-12.8,16v35.3h-17.7V23.5h12.3l3.3,8.1c4.6-5.8,11.8-9.6,19.5-9.6c8.3,0,15.2,3.9,19,10.4c4.5-6.3,11.9-10.4,20.2-10.4C343.9,22,353.4,32.6,353.4,47.9L353.4,47.9z M362.8,56.2c0-19.8,15.1-34.5,35.3-34.5c20.1,0,35.3,14.7,35.3,34.5c0,19.7-15.2,34.5-35.3,34.5C377.9,90.7,362.8,75.9,362.8,56.2L362.8,56.2z M415.5,56.2c0-10.6-7.2-17.9-17.4-17.9c-10.2,0-17.4,7.3-17.4,17.9c0,10.6,7.2,17.9,17.4,17.9C408.3,74.1,415.5,66.8,415.5,56.2L415.5,56.2z M504.3,49.3v39.6h-17.7V52.1c0-9.9-3.7-14.6-11.4-14.6c-9.1,0-14.7,6.5-14.7,17v34.3h-17.7V23.5H455l3.4,8.1c4.9-5.9,12.7-9.6,21.6-9.6C495,22,504.3,32.7,504.3,49.3L504.3,49.3z M583.3,0v88.8h-13l-2.1-5.4c-5.5,4.7-12.5,7.4-20.5,7.4c-19.8,0-34.3-14.8-34.3-34.6c0-19.8,14.5-34.5,34.3-34.5c6.7,0,12.9,2,17.9,5.4V0L583.3,0z M567,56.2c0-10.2-7.5-17.9-17.8-17.9c-10.3,0-17.8,7.6-17.8,17.9c0,10.3,7.5,17.9,17.8,17.9C559.4,74.1,567,66.4,567,56.2L567,56.2z M592.9,56.2c0-19.8,15.1-34.5,35.3-34.5c20.1,0,35.3,14.7,35.3,34.5c0,19.7-15.2,34.5-35.3,34.5C607.9,90.7,592.9,75.9,592.9,56.2L592.9,56.2z M645.6,56.2c0-10.6-7.2-17.9-17.4-17.9c-10.2,0-17.4,7.3-17.4,17.9c0,10.6,7.2,17.9,17.4,17.9C638.3,74.1,645.6,66.8,645.6,56.2L645.6,56.2z M175.5,68.9c-2.8,3.8-7.4,6-12.8,6c-8.6,0-14.4-4.9-16-13.8h49.4c0.2-1.7,0.3-3.5,0.3-5.2c0-18.8-13.8-34.3-33.8-34.3c-19.4,0-33.9,14.8-33.9,34.5c0,19.6,14.6,34.5,33.9,34.5c14.6,0,26.7-8.4,31.8-21.8H175.5z M162.7,36.8c7.9,0,13.7,4.3,16.2,12.3h-31.6C149.3,41.3,154.8,36.8,162.7,36.8L162.7,36.8z"></path></g></svg><span>Anleitung zur Anbindung von Drittanbieter-Geräten, Stand Q3/2025.</span></footer></div>
+
+<script>
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id);};
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];});};
+var store={get:function(k){try{return JSON.parse(localStorage.getItem("tg-"+k));}catch(e){return null;}},set:function(k,v){try{localStorage.setItem("tg-"+k,JSON.stringify(v));}catch(e){}}};
+var ui=function(t){return '<span class="ui">'+t+'</span>';};
+var S='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">';
+var GEAR=ui('<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"></path></svg>Zahnrad');
+var PLUS=ui('+');
+var OPEN={t:"Einstellungen öffnen",d:"Tippen Sie in der Kundenansicht der thermondo-App oben rechts auf das "+GEAR+". Dort sehen Sie alle eingebundenen Geräte."};
+var HINT={type:"hinweis",title:"Hinweis",text:"Gerätespezifische Hinweise finden Sie direkt in der App über den Link „Installationsanleitung“ oder in der <a href=\"../index.html\">Kompatibilitätsliste</a>."};
+var G=[
+ {id:"wechselrichter",label:"Wechselrichter",sub:"PV-Anlage",ico:S+'<rect x="3" y="4" width="18" height="16" rx="2.5"></rect><path d="M6.5 14c1.2-4 2.9-4 4 0s2.8 4 4 0"></path></svg>',
+  steps:[OPEN,
+   {t:"Wechselrichter hinzufügen",d:"Wählen Sie den Reiter "+ui("Wechselrichter")+" und tippen Sie auf "+PLUS+"."},
+   {t:"Typ auswählen",d:"Wählen Sie den Wechselrichter-Typ aus und tippen Sie auf "+ui("Speichern")+"."},
+   {t:"IP-Adresse finden",d:"Tippen Sie auf "+ui("IP suchen")+" und wählen Sie das Gerät mit dem passenden Namen aus der Liste. Falls nötig, geben Sie die IP-Adresse von Hand ein."},
+   {t:"Speichern",d:"Speichern Sie das Gerät. Ihr Wechselrichter erscheint jetzt in der Übersicht."}],
+  notes:[HINT]},
+ {id:"batterie",label:"Batterie",sub:"Stromspeicher",ico:S+'<rect x="2.5" y="7" width="16" height="10" rx="2"></rect><path d="M21.5 11v2"></path><path d="M7.5 12h6"></path></svg>',
+  steps:[OPEN,
+   {t:"Gerät hinzufügen",d:"Wählen Sie den Reiter "+ui("Geräte")+" und tippen Sie auf "+PLUS+"."},
+   {t:"Batterie und Typ auswählen",d:"Wählen Sie "+ui("Batterie")+" und den Typ der Batterie, oder den des Wechselrichters, an dem die Batterie hängt. Tippen Sie auf "+ui("Speichern")+"."},
+   {t:"IP-Adresse finden",d:"Tippen Sie auf "+ui("IP suchen")+" und wählen Sie das Gerät mit dem richtigen Namen aus der Liste."},
+   {t:"Kapazität eintragen und speichern",d:"Geben Sie die Kapazität der Batterie ein und speichern Sie das Gerät."}],
+  notes:[{type:"wichtig",title:"Wichtig",text:"Ist die Batterie über einen Wechselrichter eingebunden, wählen Sie die IP-Adresse des Wechselrichters."},HINT]},
+ {id:"smart-meter",label:"Smart Meter",sub:"Hausanschluss-Zähler",ico:S+'<path d="M3.5 18a9 9 0 1 1 17 0"></path><path d="M12 18l4.2-5.2"></path><circle cx="12" cy="18" r="1.1" fill="currentColor" stroke="none"></circle></svg>',
+  steps:[OPEN,
+   {t:"Smart Meter hinzufügen",d:"Wählen Sie den Reiter "+ui("Smart Meter")+" und tippen Sie auf "+PLUS+"."},
+   {t:"Typ auswählen",d:"Wählen Sie den Typ des Smart Meters, oder des Wechselrichters bzw. der Batterie, an dem er angeschlossen ist. Tippen Sie auf "+ui("Speichern")+"."},
+   {t:"IP-Adresse finden",d:"Tippen Sie auf "+ui("IP suchen")+" und wählen Sie das Gerät aus der Liste."},
+   {t:"Speichern",d:"Speichern Sie Ihre Eingabe. Der Smart Meter erscheint jetzt in der Übersicht."}],
+  notes:[{type:"achtung",title:"Achtung",text:"Es kann immer nur ein Smart Meter (Hausanschluss-Zähler) eingebunden werden. Bei Standard-Installationen ist das der Shelly Pro 3EM. Möchten Sie einen anderen Zähler nutzen, z. B. den Ihrer PV-Anlage, löschen Sie zuerst den vorhandenen Smart Meter (Mülleimer oben rechts im Gerät) und legen dann den neuen an."},HINT]},
+ {id:"wallbox",label:"Wallbox & andere",sub:"Ladestation, Smart Plug …",ico:S+'<rect x="4" y="3" width="11" height="18" rx="2"></rect><path d="M7.5 8h4M7.5 11.5h4"></path><path d="M15 9h3.2a1.8 1.8 0 0 1 1.8 1.8V16"></path><circle cx="20" cy="17.6" r="1.6"></circle></svg>',
+  steps:[OPEN,
+   {t:"Gerät hinzufügen",d:"Wählen Sie den Reiter "+ui("Geräte")+" und tippen Sie auf "+PLUS+"."},
+   {t:"Geräteart auswählen",d:"Wählen Sie die Geräteart, zum Beispiel "+ui("Auto-Ladestation (Wallbox)")+"."},
+   {t:"Modell auswählen",d:"Wählen Sie den Namen Ihrer Wallbox bzw. Ihres Geräts."},
+   {t:"IP-Adresse eintragen",d:"Geben Sie die IP-Adresse ein oder nutzen Sie den Button, um sie zu suchen."},
+   {t:"Einstellungen anpassen",d:"Konfigurieren Sie die Wallbox nach Ihren Wünschen. Die Info-Buttons in der App erklären jede Einstellung."}],
+  notes:[HINT]},
+ {id:"e-auto",label:"E-Auto",sub:"Ladestand & Reichweite",ico:S+'<path d="M4 16.5V13l2-5h12l2 5v3.5"></path><path d="M2.5 16.5h19"></path><circle cx="7.5" cy="18" r="1.6"></circle><circle cx="16.5" cy="18" r="1.6"></circle></svg>',
+  steps:[OPEN,
+   {t:"Auto hinzufügen",d:"Viele E-Autos lassen sich direkt über den Hersteller anbinden. Wählen Sie den Reiter "+ui("Autos")+" und tippen Sie auf "+PLUS+"."},
+   {t:"Marke auswählen",d:"Wählen Sie die passende Marke und bestätigen Sie mit "+ui("Weiter")+"."},
+   {t:"Beim Hersteller anmelden",d:"Melden Sie sich mit Ihren Zugangsdaten des Autoherstellers an."},
+   {t:"Daten prüfen",d:"Je nach Hersteller sehen Sie jetzt Ladezustand und Reichweite. Das Auto erscheint in der Übersicht unter "+ui("Autos")+"."}],
+  notes:[{type:"wichtig",title:"Wichtig",text:"Die Einbindung eines Autos ist nur im Premium-Abonnement von thermondo smart verfügbar."}]}
+];
+var cur=null;
+function renderPicker(){
+  $("picker").innerHTML=G.map(function(g){
+    var done=(store.get("s-"+g.id)||[]).length, all=g.steps.length;
+    return '<button class="pick" role="tab" type="button" id="tab-'+g.id+'" aria-controls="guide" aria-selected="'+(cur===g.id)+'" data-id="'+g.id+'"><span class="pick__ico">'+g.ico+'</span><span>'+esc(g.label)+'<small>'+(done?done+' von '+all+' erledigt':esc(g.sub))+'</small></span></button>';
+  }).join("");
+}
+function renderGuide(){
+  var g=G.filter(function(x){return x.id===cur;})[0];
+  var done=store.get("s-"+g.id)||[];
+  var pct=Math.round(done.length/g.steps.length*100);
+  $("guide").setAttribute("aria-labelledby","tab-"+g.id);
+  $("guide").innerHTML='<div><div class="guide__head"><h3>'+esc(g.label)+' einbinden</h3><div class="progress"><span class="bar"><i style="width:'+pct+'%"></i></span>'+done.length+' / '+g.steps.length+'</div></div>'
+   +'<ol class="steps">'+g.steps.map(function(s,i){var d=done.indexOf(i)!==-1;
+      return '<li class="st'+(d?' done':'')+'"><span class="st__n">'+(i+1)+'</span><div class="st__txt"><b>'+esc(s.t)+'</b><p>'+s.d+'</p></div><button class="done-btn" type="button" data-i="'+i+'" aria-pressed="'+d+'">'+(d?'Erledigt':'Abhaken')+'</button></li>';}).join("")+'</ol>'
+   +'<div class="finish'+(pct===100?' on':'')+'"><div><b>Geschafft: '+esc(g.label)+' ist eingebunden.</b><span>Prüfen Sie jetzt in der App, ob das Gerät „verbunden“ zeigt.</span></div></div>'
+   +(done.length?'<button class="reset" type="button" id="reset">Schritte zurücksetzen</button>':'')+'</div>'
+   +'<aside class="notes">'+g.notes.map(function(n){return '<div class="note note--'+n.type+'"><b>'+n.title+'</b>'+n.text+'</div>';}).join("")+'</aside>';
+}
+function select(id,focus,quiet){
+  if(!G.some(function(g){return g.id===id;})) id=G[0].id;
+  cur=id; renderPicker(); renderGuide();
+  var sb=$("tab-"+id), pk=$("picker"); if(sb){var l=sb.offsetLeft-pk.offsetLeft; if(l<pk.scrollLeft||l+sb.offsetWidth>pk.scrollLeft+pk.clientWidth) pk.scrollLeft=l-16;}
+  if(!quiet) try{history.replaceState(null,"","#"+id);}catch(e){}
+  if(focus){var b=$("tab-"+id); if(b) b.focus();}
+}
+$("picker").addEventListener("click",function(e){var b=e.target.closest(".pick");if(b) select(b.getAttribute("data-id"));});
+$("picker").addEventListener("keydown",function(e){
+  if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft") return;
+  var i=G.findIndex(function(g){return g.id===cur;}); i=(i+(e.key==="ArrowRight"?1:G.length-1))%G.length; select(G[i].id,true);
+});
+$("guide").addEventListener("click",function(e){
+  var b=e.target.closest(".done-btn");
+  if(b){var i=+b.getAttribute("data-i"), d=store.get("s-"+cur)||[];
+    if(d.indexOf(i)===-1) d.push(i); else d=d.filter(function(x){return x!==i;});
+    store.set("s-"+cur,d); renderPicker(); renderGuide();
+    var nb=$("guide").querySelector('.done-btn[data-i="'+i+'"]'); if(nb) nb.focus({preventScroll:true}); return;}
+  if(e.target.id==="reset"){store.set("s-"+cur,[]);renderPicker();renderGuide();}
+  
+});
+
+/* prerequisites */
+var pre=store.get("pre")||{};
+var boxes=document.querySelectorAll("[data-pre]");
+function updReady(){var n=0;boxes.forEach(function(b){if(b.checked)n++;});
+  var r=$("ready"); r.textContent=n===4?"Alles bereit. Wählen Sie unten Ihr Gerät.":n+" von 4 erledigt"; r.classList.toggle("ok",n===4);}
+boxes.forEach(function(b){b.checked=!!pre[b.getAttribute("data-pre")];
+  b.addEventListener("change",function(){pre[b.getAttribute("data-pre")]=b.checked;store.set("pre",pre);updReady();
+    if(Object.keys(pre).filter(function(k){return pre[k];}).length===4) setTimeout(function(){$("anleitung").scrollIntoView({behavior:"smooth"});},250);});});
+updReady();
+
+select((location.hash||"").slice(1),false,!location.hash);
+window.addEventListener("hashchange",function(){var h=location.hash.slice(1);if(G.some(function(g){return g.id===h;})){select(h);$("anleitung").scrollIntoView({behavior:"smooth"});}});
+
+/* theme */
+var modeBtns=document.querySelectorAll(".mode button");
+function applyTheme(m){
+  if(m==="light"||m==="dark") document.documentElement.setAttribute("data-theme",m); else {m="auto";document.documentElement.removeAttribute("data-theme");}
+  modeBtns.forEach(function(b){b.setAttribute("aria-checked",String(b.getAttribute("data-mode")===m));});
+}
+var saved=null; try{saved=localStorage.getItem("tk-theme");}catch(e){}
+applyTheme(saved);
+modeBtns.forEach(function(b){b.addEventListener("click",function(){var m=b.getAttribute("data-mode");applyTheme(m);try{localStorage.setItem("tk-theme",m);}catch(e){}});});
+document.querySelector(".mode").addEventListener("keydown",function(e){
+  if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft") return;
+  var a=[].slice.call(modeBtns), i=a.indexOf(document.activeElement); if(i<0) return;
+  var n=a[(i+(e.key==="ArrowRight"?1:a.length-1))%a.length]; n.focus(); n.click();
+});
+
+
+})();
+</script>
+<script>
+(function(){var root=document.getElementById("ip-hilfe"); if(!root) return;
+var tabs=[].slice.call(root.querySelectorAll("[data-iph]"));
+function sel(k,focus){tabs.forEach(function(b){var on=b.getAttribute("data-iph")===k; b.setAttribute("aria-selected",String(on)); b.tabIndex=on?0:-1; if(on&&focus) b.focus();});
+ root.querySelectorAll(".iph__panel").forEach(function(p){p.hidden=p.getAttribute("data-p")!==k;});}
+tabs.forEach(function(b,i){b.addEventListener("click",function(){sel(b.getAttribute("data-iph"));});
+ b.addEventListener("keydown",function(e){if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return; var j=(i+(e.key==="ArrowRight"?1:tabs.length-1))%tabs.length; sel(tabs[j].getAttribute("data-iph"),true);});});
+sel("app");})();
+</script>
+
+</body>
+</html>
