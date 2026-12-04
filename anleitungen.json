@@ -1,0 +1,5414 @@
+{
+ "stand": "2026-12-04",
+ "allgemeine_anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/geraete-anbinden.html",
+ "geraete": [
+  {
+   "name": "SMA Tripower Smart Energy",
+   "kategorie": "Wechselrichter",
+   "hersteller": "SMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sma-tripower-smart-energy.html",
+   "slug": "sma-tripower-smart-energy",
+   "rs485": false
+  },
+  {
+   "name": "SMA Sunny Boy",
+   "kategorie": "Wechselrichter",
+   "hersteller": "SMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sma-sunny-boy.html",
+   "slug": "sma-sunny-boy",
+   "rs485": false
+  },
+  {
+   "name": "KOSTAL PLENTICORE BI/G3/plus",
+   "kategorie": "Wechselrichter",
+   "hersteller": "KOSTAL",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/kostal-plenticore.html",
+   "slug": "kostal-plenticore",
+   "rs485": false
+  },
+  {
+   "name": "KOSTAL PIKO 4.2-20, BA http",
+   "kategorie": "Wechselrichter",
+   "hersteller": "KOSTAL",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/kostal-piko.html",
+   "slug": "kostal-piko",
+   "rs485": false
+  },
+  {
+   "name": "KOSTAL PIKO MP",
+   "kategorie": "Wechselrichter",
+   "hersteller": "KOSTAL",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/kostal-piko-mp.html",
+   "slug": "kostal-piko-mp",
+   "rs485": false
+  },
+  {
+   "name": "KOSTAL PIKO CI",
+   "kategorie": "Wechselrichter",
+   "hersteller": "KOSTAL",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/kostal-piko-ci.html",
+   "slug": "kostal-piko-ci",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung B-control EM300",
+   "kategorie": "Wechselrichter",
+   "hersteller": "B-control",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/b-control-em300.html",
+   "slug": "b-control-em300",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung smart-me Cloud",
+   "kategorie": "Wechselrichter",
+   "hersteller": "smart-me",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/smart-me-cloud-produktion.html",
+   "slug": "smart-me-cloud-produktion",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung smart-me TCP",
+   "kategorie": "Wechselrichter",
+   "hersteller": "smart-me",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/smart-me-tcp.html",
+   "slug": "smart-me-tcp",
+   "rs485": false
+  },
+  {
+   "name": "KACO Tx1, Tx3",
+   "kategorie": "Wechselrichter",
+   "hersteller": "KACO",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/kaco.html",
+   "slug": "kaco",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung ASKOMA Smart Meter I",
+   "kategorie": "Wechselrichter",
+   "hersteller": "ASKOMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/askoma-smart-meter-rtu.html",
+   "slug": "askoma-smart-meter-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Produktionsmessung ASKOMA Smart Meter II",
+   "kategorie": "Wechselrichter",
+   "hersteller": "ASKOMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/askoma-smart-meter-rtu.html",
+   "slug": "askoma-smart-meter-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Produktionsmessung ASKOMA Smart Meter III",
+   "kategorie": "Wechselrichter",
+   "hersteller": "ASKOMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/askoma-smart-meter-rtu.html",
+   "slug": "askoma-smart-meter-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Produktionsmessung Shelly 3EM",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-3em.html",
+   "slug": "shelly-3em",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Shelly Pro 3EM",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-3em.html",
+   "slug": "shelly-pro-3em",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Shelly 3EM-63",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-3em-63.html",
+   "slug": "shelly-3em-63",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Shelly (Plus) 1PM",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-plus-1pm.html",
+   "slug": "shelly-plus-1pm",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Shelly (Plug) Plug S",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-plug-s.html",
+   "slug": "shelly-plug-s",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Shelly (Plug) Plug S Gen3",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-plug-s.html",
+   "slug": "shelly-plug-s",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Shelly Pro 2PM",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-2pm.html",
+   "slug": "shelly-pro-2pm",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Shelly EM",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-em.html",
+   "slug": "shelly-em",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Shelly EM Gen3",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-em.html",
+   "slug": "shelly-em",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Shelly Mini 1PM",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-mini-1pm.html",
+   "slug": "shelly-mini-1pm",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Shelly Pro EM-50",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-em-50.html",
+   "slug": "shelly-pro-em-50",
+   "rs485": false
+  },
+  {
+   "name": "ABB UNO/PVI/TRIO mit VSN300",
+   "kategorie": "Wechselrichter",
+   "hersteller": "ABB",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fimer-abb.html",
+   "slug": "fimer-abb",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung my-PV Power Meter",
+   "kategorie": "Wechselrichter",
+   "hersteller": "my-PV",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mypv-power-meter.html",
+   "slug": "mypv-power-meter",
+   "rs485": false
+  },
+  {
+   "name": "sonnenBatterie",
+   "kategorie": "Wechselrichter",
+   "hersteller": "sonnenBatterie",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sonnenbatterie.html",
+   "slug": "sonnenbatterie",
+   "rs485": false
+  },
+  {
+   "name": "sonnenBatterie 10",
+   "kategorie": "Wechselrichter",
+   "hersteller": "sonnenBatterie",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sonnenbatterie.html",
+   "slug": "sonnenbatterie",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Carlo Gavazzi Gavazzi EM24",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Carlo Gavazzi",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/carlo-gavazzi-em24-em3xx.html",
+   "slug": "carlo-gavazzi-em24-em3xx",
+   "rs485": false
+  },
+  {
+   "name": "Carlo Gavazzi EM3xx",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Carlo Gavazzi",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/carlo-gavazzi-em24-em3xx.html",
+   "slug": "carlo-gavazzi-em24-em3xx",
+   "rs485": true
+  },
+  {
+   "name": "Carlo Gavazzi EM5xx",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Carlo Gavazzi",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/carlo-gavazzi-em5xx.html",
+   "slug": "carlo-gavazzi-em5xx",
+   "rs485": true
+  },
+  {
+   "name": "Huawei SUN2000",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Huawei",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/huawei-sun2000.html",
+   "slug": "huawei-sun2000",
+   "rs485": false
+  },
+  {
+   "name": "Huawei SmartLogger3000",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Huawei",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/huawei-smartlogger3000.html",
+   "slug": "huawei-smartlogger3000",
+   "rs485": false
+  },
+  {
+   "name": "Huawei EMMA",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Huawei",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/huawei-emma.html",
+   "slug": "huawei-emma",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung myStrom Energy Control Switch",
+   "kategorie": "Wechselrichter",
+   "hersteller": "myStrom",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mystrom-energy-control-switch.html",
+   "slug": "mystrom-energy-control-switch",
+   "rs485": false
+  },
+  {
+   "name": "E3/DC Batterie",
+   "kategorie": "Wechselrichter",
+   "hersteller": "E3/DC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/e3dc.html",
+   "slug": "e3dc",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung E3/DC",
+   "kategorie": "Wechselrichter",
+   "hersteller": "E3/DC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/e3dc.html",
+   "slug": "e3dc",
+   "rs485": false
+  },
+  {
+   "name": "sonnenBatterie eco 7.0",
+   "kategorie": "Wechselrichter",
+   "hersteller": "sonnenBatterie",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sonnenbatterie.html",
+   "slug": "sonnenbatterie",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Fronius Smart Meter",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fronius-solar-api.html",
+   "slug": "fronius-solar-api",
+   "rs485": false
+  },
+  {
+   "name": "RCT Power",
+   "kategorie": "Wechselrichter",
+   "hersteller": "RCT",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/rct-power.html",
+   "slug": "rct-power",
+   "rs485": false
+  },
+  {
+   "name": "LG ESS HOME 8/10",
+   "kategorie": "Wechselrichter",
+   "hersteller": "LG",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/lg-ess-home.html",
+   "slug": "lg-ess-home",
+   "rs485": false
+  },
+  {
+   "name": "Sungrow mit Logger 1000",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Sungrow",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sungrow-sg.html",
+   "slug": "sungrow-sg",
+   "rs485": false
+  },
+  {
+   "name": "Sungrow SHxxRT",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Sungrow",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sungrow-sh.html",
+   "slug": "sungrow-sh",
+   "rs485": false
+  },
+  {
+   "name": "Sungrow SHxxRS/T",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Sungrow",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sungrow-sh.html",
+   "slug": "sungrow-sh",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung EMU M-Bus Center",
+   "kategorie": "Wechselrichter",
+   "hersteller": "EMU",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/emu-m-center.html",
+   "slug": "emu-m-center",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung EMU PROFESSIONAL I/II",
+   "kategorie": "Wechselrichter",
+   "hersteller": "EMU",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/emu-professional-2.html",
+   "slug": "emu-professional-2",
+   "rs485": true
+  },
+  {
+   "name": "neoom KJUUBE",
+   "kategorie": "Wechselrichter",
+   "hersteller": "neoom",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/neoom-beaam.html",
+   "slug": "neoom-beaam",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Climkit PV",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Climkit",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/climkit.html",
+   "slug": "climkit",
+   "rs485": false
+  },
+  {
+   "name": "GoodWe ET / EH / BH / BT 5-10kW",
+   "kategorie": "Wechselrichter",
+   "hersteller": "GoodWe",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/goodwe-et.html",
+   "slug": "goodwe-et",
+   "rs485": false
+  },
+  {
+   "name": "GoodWe ET",
+   "kategorie": "Wechselrichter",
+   "hersteller": "GoodWe",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/goodwe-et-rtu.html",
+   "slug": "goodwe-et-rtu",
+   "rs485": true
+  },
+  {
+   "name": "GoodWe SDT/SMT",
+   "kategorie": "Wechselrichter",
+   "hersteller": "GoodWe",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/goodwe-sdt-smt-rtu.html",
+   "slug": "goodwe-sdt-smt-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Produktionsmessung Solar-Log Base",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Solar-Log",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solar-log-base.html",
+   "slug": "solar-log-base",
+   "rs485": false
+  },
+  {
+   "name": "ADS-TEC StoraXe® Home & Small Business",
+   "kategorie": "Wechselrichter",
+   "hersteller": "ADS-TEC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/adstec-storaxe.html",
+   "slug": "adstec-storaxe",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Socomec Countis E27/E47",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Socomec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/socomec-countis.html",
+   "slug": "socomec-countis",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Siemens 7KM",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Siemens",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/siemens-7km.html",
+   "slug": "siemens-7km",
+   "rs485": true
+  },
+  {
+   "name": "Produktionsmessung Siemens 7KT1666 (80A)",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Siemens",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/siemens-7kt-pac1600.html",
+   "slug": "siemens-7kt-pac1600",
+   "rs485": true
+  },
+  {
+   "name": "Produktionsmessung Siemens 7KT1662 (5A)",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Siemens",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/siemens-7kt-pac1600.html",
+   "slug": "siemens-7kt-pac1600",
+   "rs485": true
+  },
+  {
+   "name": "Produktionsmessung ABB EQmatic",
+   "kategorie": "Wechselrichter",
+   "hersteller": "ABB",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/abb-eqmatic.html",
+   "slug": "abb-eqmatic",
+   "rs485": false
+  },
+  {
+   "name": "Fimer PVS",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Fimer",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fimer-abb.html",
+   "slug": "fimer-abb",
+   "rs485": false
+  },
+  {
+   "name": "SolaX Power X1 & X3 Hybrid G3",
+   "kategorie": "Wechselrichter",
+   "hersteller": "SolaX",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solax-hybrid.html",
+   "slug": "solax-hybrid",
+   "rs485": false
+  },
+  {
+   "name": "SolaX Power X1 & X3 Hybrid G4",
+   "kategorie": "Wechselrichter",
+   "hersteller": "SolaX",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solax-hybrid.html",
+   "slug": "solax-hybrid",
+   "rs485": true
+  },
+  {
+   "name": "Sofar HYD 5-20KTL-3PH",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Sofar",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sofar-hyd-5-20ktl.html",
+   "slug": "sofar-hyd-5-20ktl",
+   "rs485": true
+  },
+  {
+   "name": "Sofar HYD 5K-20KTL-3PH",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Sofar",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sofar-hyd-5-20ktl.html",
+   "slug": "sofar-hyd-5-20ktl",
+   "rs485": true
+  },
+  {
+   "name": "Sofar KTLX-G3",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Sofar",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sofar-ktlx-g3.html",
+   "slug": "sofar-ktlx-g3",
+   "rs485": true
+  },
+  {
+   "name": "Victron Energy Venus GX PV DC",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Victron Energy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/victron-venus-gx.html",
+   "slug": "victron-venus-gx",
+   "rs485": false
+  },
+  {
+   "name": "Victron Energy Venus GX PV DC (zusätzlicher Wechselrichter)",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Victron Energy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/victron-venus-gx.html",
+   "slug": "victron-venus-gx",
+   "rs485": false
+  },
+  {
+   "name": "innov.energy Salidomo",
+   "kategorie": "Wechselrichter",
+   "hersteller": "innov.energy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/innovenergy-salidomo.html",
+   "slug": "innovenergy-salidomo",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Solar-Log PRO380",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Solar-Log",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solar-log-pro380.html",
+   "slug": "solar-log-pro380",
+   "rs485": true
+  },
+  {
+   "name": "Produktionsmessung K'ELECTRIC KE-P-80",
+   "kategorie": "Wechselrichter",
+   "hersteller": "K'ELECTRIC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/kelectric-ke-p-80.html",
+   "slug": "kelectric-ke-p-80",
+   "rs485": true
+  },
+  {
+   "name": "Produktionsmessung Optec ecs M3PRO",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Optec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/optec-m3pro-rtu.html",
+   "slug": "optec-m3pro-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Sungrow SG",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Sungrow",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sungrow-sg.html",
+   "slug": "sungrow-sg",
+   "rs485": false
+  },
+  {
+   "name": "Studer Innotec next3",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Studer Innotec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/studer-innotec-next3.html",
+   "slug": "studer-innotec-next3",
+   "rs485": false
+  },
+  {
+   "name": "SMA Data Manager",
+   "kategorie": "Wechselrichter",
+   "hersteller": "SMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sma-data-manager.html",
+   "slug": "sma-data-manager",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung hbTec",
+   "kategorie": "Wechselrichter",
+   "hersteller": "hbTec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/hbtec-zaehler.html",
+   "slug": "hbtec-zaehler",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung my-PV Power Meter Wifi",
+   "kategorie": "Wechselrichter",
+   "hersteller": "my-PV",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mypv-power-meter.html",
+   "slug": "mypv-power-meter",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Schneider Electric PowerTag-Reihe über Panel Server",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Schneider Electric",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/schneider-powertag.html",
+   "slug": "schneider-powertag",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Schneider Electric iEM3000-Reihe über Panel Server",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Schneider Electric",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/schneider-iem3000-panel-server.html",
+   "slug": "schneider-iem3000-panel-server",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Schneider Electric iEM3000-Reihe",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Schneider Electric",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/schneider-iem3000-rtu.html",
+   "slug": "schneider-iem3000-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Produktionsmessung Solvimus MUC.EASYPLUS",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Solvimus",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solvimus-muc-easyplus.html",
+   "slug": "solvimus-muc-easyplus",
+   "rs485": false
+  },
+  {
+   "name": "Enphase IQ Gateway Metered",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Enphase",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/enphase-iq-gateway.html",
+   "slug": "enphase-iq-gateway",
+   "rs485": false
+  },
+  {
+   "name": "SolarMax MAX.STORAGE Ultimate",
+   "kategorie": "Wechselrichter",
+   "hersteller": "SolarMax",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solarmax-max-storage-ultimate.html",
+   "slug": "solarmax-max-storage-ultimate",
+   "rs485": false
+  },
+  {
+   "name": "SolarMax SMT-Serie",
+   "kategorie": "Wechselrichter",
+   "hersteller": "SolarMax",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solarmax-smt.html",
+   "slug": "solarmax-smt",
+   "rs485": true
+  },
+  {
+   "name": "Produktionsmessung SMA Energy Meter-20",
+   "kategorie": "Wechselrichter",
+   "hersteller": "SMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sma-energy-meter-20.html",
+   "slug": "sma-energy-meter-20",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung DZG MDVH 4006",
+   "kategorie": "Wechselrichter",
+   "hersteller": "DZG",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/dzg-dvh-mdvh.html",
+   "slug": "dzg-dvh-mdvh",
+   "rs485": true
+  },
+  {
+   "name": "Produktionsmessung DZG DVH 4013",
+   "kategorie": "Wechselrichter",
+   "hersteller": "DZG",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/dzg-dvh-mdvh.html",
+   "slug": "dzg-dvh-mdvh",
+   "rs485": true
+  },
+  {
+   "name": "Fox ESS AIO H3",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Fox ESS",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fox-ess-rtu.html",
+   "slug": "fox-ess-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Fox ESS AIO H3 PRO",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Fox ESS",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fox-ess-rtu.html",
+   "slug": "fox-ess-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Sonnenkraft SKHWR Hybrid-Wechselrichter",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Sonnenkraft",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sonnenkraft-skhwr.html",
+   "slug": "sonnenkraft-skhwr",
+   "rs485": true
+  },
+  {
+   "name": "Fox ESS R-Series",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Fox ESS",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fox-ess-rtu.html",
+   "slug": "fox-ess-rtu",
+   "rs485": true
+  },
+  {
+   "name": "SolarEdge SE",
+   "kategorie": "Wechselrichter",
+   "hersteller": "SolarEdge",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solaredge.html",
+   "slug": "solaredge",
+   "rs485": false
+  },
+  {
+   "name": "SolarEdge SE zusätzliche Messung",
+   "kategorie": "Wechselrichter",
+   "hersteller": "SolarEdge",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solaredge.html",
+   "slug": "solaredge",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Eastron SDM 630",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Eastron",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/eastron-sdm-rtu.html",
+   "slug": "eastron-sdm-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Produktionsmessung Controlin SKD-103-ME",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Controlin",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/controlin-skd-103-me.html",
+   "slug": "controlin-skd-103-me",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Controlin SKD-103-M/LM",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Controlin",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/controlin-skd-rtu.html",
+   "slug": "controlin-skd-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Produktionsmessung KOSTAL KEM Serie P",
+   "kategorie": "Wechselrichter",
+   "hersteller": "KOSTAL",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/kostal-kem-rtu.html",
+   "slug": "kostal-kem-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Produktionsmessung Eastron SDM 72D",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Eastron",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/eastron-sdm-rtu.html",
+   "slug": "eastron-sdm-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Fronius Galvo, GEN24, Hybrid, Symo, Tauro, Verto",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fronius-solar-api.html",
+   "slug": "fronius-solar-api",
+   "rs485": false
+  },
+  {
+   "name": "Fronius GEN24",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fronius-gen24-modbus.html",
+   "slug": "fronius-gen24-modbus",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung ABB B/D-Series",
+   "kategorie": "Wechselrichter",
+   "hersteller": "ABB",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/abb-b-series-rtu.html",
+   "slug": "abb-b-series-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Growatt MID, MOD & SPH",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Growatt",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/growatt-rtu.html",
+   "slug": "growatt-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Produktionsmessung Janitza UMG 96RM-E/PN",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Janitza",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/janitza-umg-96rm.html",
+   "slug": "janitza-umg-96rm",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Janitza UMG 604/512 Pro",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Janitza",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/janitza-umg-512-604.html",
+   "slug": "janitza-umg-512-604",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung CHINT DTSU666",
+   "kategorie": "Wechselrichter",
+   "hersteller": "CHINT",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/chint-dtsu666-rtu.html",
+   "slug": "chint-dtsu666-rtu",
+   "rs485": true
+  },
+  {
+   "name": "SolarMax S & MT",
+   "kategorie": "Wechselrichter",
+   "hersteller": "SolarMax",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solarmax-s-mt.html",
+   "slug": "solarmax-s-mt",
+   "rs485": false
+  },
+  {
+   "name": "Solinteg MHT",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Solinteg",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solinteg-mht.html",
+   "slug": "solinteg-mht",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Phoenix Contact Contact EEM-EM3XX",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Phoenix Contact",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/phoenix-contact-eem-em3xx.html",
+   "slug": "phoenix-contact-eem-em3xx",
+   "rs485": true
+  },
+  {
+   "name": "Produktionsmessung Phoenix Contact Contact EEM-MA/MB",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Phoenix Contact",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/phoenix-contact-eem-ma-mb.html",
+   "slug": "phoenix-contact-eem-ma-mb",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Phoenix Contact Contact EEM-EM357-EE",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Phoenix Contact",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/phoenix-eem-em357.html",
+   "slug": "phoenix-eem-em357",
+   "rs485": true
+  },
+  {
+   "name": "Tesla Powerwall 2",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Tesla",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/tesla-powerwall-2.html",
+   "slug": "tesla-powerwall-2",
+   "rs485": false
+  },
+  {
+   "name": "Deye SUN 5-50K-SG Low Voltage",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Deye",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/deye-sun-sg.html",
+   "slug": "deye-sun-sg",
+   "rs485": true
+  },
+  {
+   "name": "Deye SUN 5-50K-SG High Voltage",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Deye",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/deye-sun-sg.html",
+   "slug": "deye-sun-sg",
+   "rs485": true
+  },
+  {
+   "name": "Jinko RTU High Voltage",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Jinko",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/jinko-hv-rtu.html",
+   "slug": "jinko-hv-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Solis S5-GC (25-40)",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Solis",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solis-s5-gc-rtu.html",
+   "slug": "solis-s5-gc-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Solis Hybrid",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Solis",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solis-hybrid-rtu.html",
+   "slug": "solis-hybrid-rtu",
+   "rs485": true
+  },
+  {
+   "name": "LEDVANCE Hybrid",
+   "kategorie": "Wechselrichter",
+   "hersteller": "LEDVANCE",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ledvance-hybrid.html",
+   "slug": "ledvance-hybrid",
+   "rs485": true
+  },
+  {
+   "name": "AXITEC AXIhycon 5H-10H, 12-20H, 29.9H-50H",
+   "kategorie": "Wechselrichter",
+   "hersteller": "AXITEC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/axitec-axihycon.html",
+   "slug": "axitec-axihycon",
+   "rs485": true
+  },
+  {
+   "name": "APsystems EZ1-M",
+   "kategorie": "Wechselrichter",
+   "hersteller": "APsystems",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/apsystems-ez1.html",
+   "slug": "apsystems-ez1",
+   "rs485": false
+  },
+  {
+   "name": "M-TEC Energy Butler GEN2",
+   "kategorie": "Wechselrichter",
+   "hersteller": "M-TEC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mtec-energy-butler-gen2.html",
+   "slug": "mtec-energy-butler-gen2",
+   "rs485": true
+  },
+  {
+   "name": "M-TEC Energy Butler GEN3",
+   "kategorie": "Wechselrichter",
+   "hersteller": "M-TEC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mtec-energy-butler.html",
+   "slug": "mtec-energy-butler",
+   "rs485": true
+  },
+  {
+   "name": "Swaytronic Hybrid Smartinverter",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Swaytronic",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/swaytronic.html",
+   "slug": "swaytronic",
+   "rs485": false
+  },
+  {
+   "name": "Sigenergy SigenStor",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Sigenergy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sigenergy.html",
+   "slug": "sigenergy",
+   "rs485": false
+  },
+  {
+   "name": "Solplanet",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Solplanet",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solplanet-asw.html",
+   "slug": "solplanet-asw",
+   "rs485": true
+  },
+  {
+   "name": "Trina Solar Solar",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Trina Solar",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/trina-nexeos.html",
+   "slug": "trina-nexeos",
+   "rs485": true
+  },
+  {
+   "name": "UPM Algodue UPM 209",
+   "kategorie": "Wechselrichter",
+   "hersteller": "UPM",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/algodue-upm-209.html",
+   "slug": "algodue-upm-209",
+   "rs485": true
+  },
+  {
+   "name": "Senmarck All-In-One",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Senmarck",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/senmarck.html",
+   "slug": "senmarck",
+   "rs485": true
+  },
+  {
+   "name": "Fenecon",
+   "kategorie": "Wechselrichter",
+   "hersteller": "FENECON",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fenecon-home.html",
+   "slug": "fenecon-home",
+   "rs485": false
+  },
+  {
+   "name": "Ubbink BESS 1.0",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Ubbink",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ubbink-bess.html",
+   "slug": "ubbink-bess",
+   "rs485": true
+  },
+  {
+   "name": "Eaton xStorage Hybrid",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Eaton",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/eaton-xstorage-hybrid.html",
+   "slug": "eaton-xstorage-hybrid",
+   "rs485": true
+  },
+  {
+   "name": "Produktionsmessung WAGO MID & METAS",
+   "kategorie": "Wechselrichter",
+   "hersteller": "WAGO",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/wago-mid-metas.html",
+   "slug": "wago-mid-metas",
+   "rs485": true
+  },
+  {
+   "name": "whatwatt Go (Cloud)",
+   "kategorie": "Wechselrichter",
+   "hersteller": "whatwatt",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/whatwatt-go-cloud.html",
+   "slug": "whatwatt-go-cloud",
+   "rs485": false
+  },
+  {
+   "name": "Bridge Smart Meter",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Bridge",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/bridge-smart-meter.html",
+   "slug": "bridge-smart-meter",
+   "rs485": false
+  },
+  {
+   "name": "neoom BEAAM",
+   "kategorie": "Wechselrichter",
+   "hersteller": "neoom",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/neoom-beaam.html",
+   "slug": "neoom-beaam",
+   "rs485": false
+  },
+  {
+   "name": "Sunwoda SunESS Power All-in-One",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Sunwoda",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sunwoda-suness.html",
+   "slug": "sunwoda-suness",
+   "rs485": true
+  },
+  {
+   "name": "Produktionsmessung SMARTFOX Energy Meter 3ph",
+   "kategorie": "Wechselrichter",
+   "hersteller": "SMARTFOX",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/smartfox-energy-meter-rtu.html",
+   "slug": "smartfox-energy-meter-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Strong Energy ALFRED",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Strong Energy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/strong-energy-alfred.html",
+   "slug": "strong-energy-alfred",
+   "rs485": true
+  },
+  {
+   "name": "Delta RPI",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Delta",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/delta-rpi.html",
+   "slug": "delta-rpi",
+   "rs485": true
+  },
+  {
+   "name": "EcoFlow Power Ocean Plus",
+   "kategorie": "Wechselrichter",
+   "hersteller": "EcoFlow",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ecoflow-powerocean-plus.html",
+   "slug": "ecoflow-powerocean-plus",
+   "rs485": false
+  },
+  {
+   "name": "TQ-Systems EM420/SU100/MU100, B-control EM 300",
+   "kategorie": "Wechselrichter",
+   "hersteller": "TQ-Systems",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/tq-systems-em420.html",
+   "slug": "tq-systems-em420",
+   "rs485": false
+  },
+  {
+   "name": "AlphaESS Storion Smile",
+   "kategorie": "Wechselrichter",
+   "hersteller": "AlphaESS",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/alpha-ess.html",
+   "slug": "alpha-ess",
+   "rs485": false
+  },
+  {
+   "name": "Fronius Galvo, GEN24, Hybrid, Symo, Tauro, Verto",
+   "kategorie": "Smart Meter",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fronius-solar-api.html",
+   "slug": "fronius-solar-api",
+   "rs485": false
+  },
+  {
+   "name": "Fronius GEN24 Smart Meter",
+   "kategorie": "Smart Meter",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fronius-gen24-modbus.html",
+   "slug": "fronius-gen24-modbus",
+   "rs485": false
+  },
+  {
+   "name": "SolarEdge Energy Meter",
+   "kategorie": "Smart Meter",
+   "hersteller": "SolarEdge",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solaredge.html",
+   "slug": "solaredge",
+   "rs485": false
+  },
+  {
+   "name": "GUDE Systems Expert Net Control 2312-1",
+   "kategorie": "Smart Meter",
+   "hersteller": "GUDE",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/gude-2312-smart-meter.html",
+   "slug": "gude-2312-smart-meter",
+   "rs485": false
+  },
+  {
+   "name": "Emoncms Smart Meter",
+   "kategorie": "Smart Meter",
+   "hersteller": "Emoncms",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/emoncms-smart-meter.html",
+   "slug": "emoncms-smart-meter",
+   "rs485": false
+  },
+  {
+   "name": "B-control EM 300",
+   "kategorie": "Smart Meter",
+   "hersteller": "B-control",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/b-control-em300.html",
+   "slug": "b-control-em300",
+   "rs485": false
+  },
+  {
+   "name": "smart-me Cloud",
+   "kategorie": "Smart Meter",
+   "hersteller": "smart-me",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/smart-me-cloud.html",
+   "slug": "smart-me-cloud",
+   "rs485": false
+  },
+  {
+   "name": "smart-me TCP",
+   "kategorie": "Smart Meter",
+   "hersteller": "smart-me",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/smart-me-tcp.html",
+   "slug": "smart-me-tcp",
+   "rs485": false
+  },
+  {
+   "name": "Clemap Energy Monitoring, Gateway, Load Management",
+   "kategorie": "Smart Meter",
+   "hersteller": "Clemap",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/clemap-one.html",
+   "slug": "clemap-one",
+   "rs485": false
+  },
+  {
+   "name": "sonnenBatterie",
+   "kategorie": "Smart Meter",
+   "hersteller": "sonnenBatterie",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sonnenbatterie.html",
+   "slug": "sonnenbatterie",
+   "rs485": false
+  },
+  {
+   "name": "sonnenBatterie 10",
+   "kategorie": "Smart Meter",
+   "hersteller": "sonnenBatterie",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sonnenbatterie.html",
+   "slug": "sonnenbatterie",
+   "rs485": false
+  },
+  {
+   "name": "Carlo Gavazzi EM24",
+   "kategorie": "Smart Meter",
+   "hersteller": "Carlo Gavazzi",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/carlo-gavazzi-em24-em3xx.html",
+   "slug": "carlo-gavazzi-em24-em3xx",
+   "rs485": false
+  },
+  {
+   "name": "Carlo Gavazzi EM3xx",
+   "kategorie": "Smart Meter",
+   "hersteller": "Carlo Gavazzi",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/carlo-gavazzi-em24-em3xx.html",
+   "slug": "carlo-gavazzi-em24-em3xx",
+   "rs485": true
+  },
+  {
+   "name": "Carlo Gavazzi EM5xx",
+   "kategorie": "Smart Meter",
+   "hersteller": "Carlo Gavazzi",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/carlo-gavazzi-em5xx.html",
+   "slug": "carlo-gavazzi-em5xx",
+   "rs485": true
+  },
+  {
+   "name": "my-PV Power Meter",
+   "kategorie": "Smart Meter",
+   "hersteller": "my-PV",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mypv-power-meter.html",
+   "slug": "mypv-power-meter",
+   "rs485": false
+  },
+  {
+   "name": "my-PV Power Meter Wifi",
+   "kategorie": "Smart Meter",
+   "hersteller": "my-PV",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mypv-power-meter.html",
+   "slug": "mypv-power-meter",
+   "rs485": false
+  },
+  {
+   "name": "ASKOMA Smart Meter",
+   "kategorie": "Smart Meter",
+   "hersteller": "ASKOMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/askoma-smart-meter-rtu.html",
+   "slug": "askoma-smart-meter-rtu",
+   "rs485": true
+  },
+  {
+   "name": "ASKOMA Smart Meter II",
+   "kategorie": "Smart Meter",
+   "hersteller": "ASKOMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/askoma-smart-meter-rtu.html",
+   "slug": "askoma-smart-meter-rtu",
+   "rs485": true
+  },
+  {
+   "name": "ASKOMA Smart Meter III",
+   "kategorie": "Smart Meter",
+   "hersteller": "ASKOMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/askoma-smart-meter-rtu.html",
+   "slug": "askoma-smart-meter-rtu",
+   "rs485": true
+  },
+  {
+   "name": "KOSTAL Smart Energy Meter",
+   "kategorie": "Smart Meter",
+   "hersteller": "KOSTAL",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/kostal-plenticore.html",
+   "slug": "kostal-plenticore",
+   "rs485": false
+  },
+  {
+   "name": "KOSTAL PLENTICORE BI/G3/plus",
+   "kategorie": "Smart Meter",
+   "hersteller": "KOSTAL",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/kostal-plenticore.html",
+   "slug": "kostal-plenticore",
+   "rs485": false
+  },
+  {
+   "name": "Shelly 3EM",
+   "kategorie": "Smart Meter",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-3em.html",
+   "slug": "shelly-3em",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Pro 3EM",
+   "kategorie": "Smart Meter",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-3em.html",
+   "slug": "shelly-pro-3em",
+   "rs485": false
+  },
+  {
+   "name": "Shelly 3EM-63",
+   "kategorie": "Smart Meter",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-3em-63.html",
+   "slug": "shelly-3em-63",
+   "rs485": false
+  },
+  {
+   "name": "Tesla Powerwall 2",
+   "kategorie": "Smart Meter",
+   "hersteller": "Tesla",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/tesla-powerwall-2.html",
+   "slug": "tesla-powerwall-2",
+   "rs485": false
+  },
+  {
+   "name": "GREENROCK energy storage",
+   "kategorie": "Smart Meter",
+   "hersteller": "GREENROCK",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/greenrock.html",
+   "slug": "greenrock",
+   "rs485": false
+  },
+  {
+   "name": "Socomec Countis E27/E47",
+   "kategorie": "Smart Meter",
+   "hersteller": "Socomec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/socomec-countis.html",
+   "slug": "socomec-countis",
+   "rs485": false
+  },
+  {
+   "name": "sonnenBatterie eco 7.0",
+   "kategorie": "Smart Meter",
+   "hersteller": "sonnenBatterie",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sonnenbatterie.html",
+   "slug": "sonnenbatterie",
+   "rs485": false
+  },
+  {
+   "name": "E3/DC Batterie",
+   "kategorie": "Smart Meter",
+   "hersteller": "E3/DC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/e3dc.html",
+   "slug": "e3dc",
+   "rs485": false
+  },
+  {
+   "name": "EMU M-Bus Center",
+   "kategorie": "Smart Meter",
+   "hersteller": "EMU",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/emu-m-center.html",
+   "slug": "emu-m-center",
+   "rs485": false
+  },
+  {
+   "name": "EMU PROFESSIONAL I/II",
+   "kategorie": "Smart Meter",
+   "hersteller": "EMU",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/emu-professional-2.html",
+   "slug": "emu-professional-2",
+   "rs485": true
+  },
+  {
+   "name": "Huawei Smart Power Sensor",
+   "kategorie": "Smart Meter",
+   "hersteller": "Huawei",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/huawei-sun2000.html",
+   "slug": "huawei-sun2000",
+   "rs485": false
+  },
+  {
+   "name": "Huawei SmartLogger3000",
+   "kategorie": "Smart Meter",
+   "hersteller": "Huawei",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/huawei-smartlogger3000.html",
+   "slug": "huawei-smartlogger3000",
+   "rs485": false
+  },
+  {
+   "name": "Huawei EMMA",
+   "kategorie": "Smart Meter",
+   "hersteller": "Huawei",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/huawei-emma.html",
+   "slug": "huawei-emma",
+   "rs485": false
+  },
+  {
+   "name": "Solarwatt MyReserve",
+   "kategorie": "Smart Meter",
+   "hersteller": "Solarwatt",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solarwatt-myreserve.html",
+   "slug": "solarwatt-myreserve",
+   "rs485": false
+  },
+  {
+   "name": "SMA Energy Meter",
+   "kategorie": "Smart Meter",
+   "hersteller": "SMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sma-energy-meter.html",
+   "slug": "sma-energy-meter",
+   "rs485": false
+  },
+  {
+   "name": "RCT Power SENSOR",
+   "kategorie": "Smart Meter",
+   "hersteller": "RCT",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/rct-power.html",
+   "slug": "rct-power",
+   "rs485": false
+  },
+  {
+   "name": "LG ESS HOME 8/10",
+   "kategorie": "Smart Meter",
+   "hersteller": "LG",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/lg-ess-home.html",
+   "slug": "lg-ess-home",
+   "rs485": false
+  },
+  {
+   "name": "Siemens 7KM",
+   "kategorie": "Smart Meter",
+   "hersteller": "Siemens",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/siemens-7km.html",
+   "slug": "siemens-7km",
+   "rs485": true
+  },
+  {
+   "name": "Siemens 7KT1666 (80A)",
+   "kategorie": "Smart Meter",
+   "hersteller": "Siemens",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/siemens-7kt-pac1600.html",
+   "slug": "siemens-7kt-pac1600",
+   "rs485": true
+  },
+  {
+   "name": "Siemens 7KT1662 (5A)",
+   "kategorie": "Smart Meter",
+   "hersteller": "Siemens",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/siemens-7kt-pac1600.html",
+   "slug": "siemens-7kt-pac1600",
+   "rs485": true
+  },
+  {
+   "name": "innov.energy Salidomo",
+   "kategorie": "Smart Meter",
+   "hersteller": "innov.energy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/innovenergy-salidomo.html",
+   "slug": "innovenergy-salidomo",
+   "rs485": false
+  },
+  {
+   "name": "Victron Energy Venus GX Smart Meter",
+   "kategorie": "Smart Meter",
+   "hersteller": "Victron Energy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/victron-venus-gx.html",
+   "slug": "victron-venus-gx",
+   "rs485": false
+  },
+  {
+   "name": "modual Basic / Lite AC",
+   "kategorie": "Smart Meter",
+   "hersteller": "modual",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/modual.html",
+   "slug": "modual",
+   "rs485": false
+  },
+  {
+   "name": "neoom KJUUBE",
+   "kategorie": "Smart Meter",
+   "hersteller": "neoom",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/neoom-beaam.html",
+   "slug": "neoom-beaam",
+   "rs485": false
+  },
+  {
+   "name": "Climkit Hauptzähler",
+   "kategorie": "Smart Meter",
+   "hersteller": "Climkit",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/climkit.html",
+   "slug": "climkit",
+   "rs485": false
+  },
+  {
+   "name": "Solar-Log Base",
+   "kategorie": "Smart Meter",
+   "hersteller": "Solar-Log",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solar-log-base.html",
+   "slug": "solar-log-base",
+   "rs485": false
+  },
+  {
+   "name": "Optec ECS M3PRO",
+   "kategorie": "Smart Meter",
+   "hersteller": "Optec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/optec-m3pro-rtu.html",
+   "slug": "optec-m3pro-rtu",
+   "rs485": true
+  },
+  {
+   "name": "ADS-TEC StoraXe® Home & Small Business",
+   "kategorie": "Smart Meter",
+   "hersteller": "ADS-TEC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/adstec-storaxe.html",
+   "slug": "adstec-storaxe",
+   "rs485": false
+  },
+  {
+   "name": "Janitza UMG 96RM-E/PN",
+   "kategorie": "Smart Meter",
+   "hersteller": "Janitza",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/janitza-umg-96rm.html",
+   "slug": "janitza-umg-96rm",
+   "rs485": false
+  },
+  {
+   "name": "Janitza UMG 512 PRO, 604",
+   "kategorie": "Smart Meter",
+   "hersteller": "Janitza",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/janitza-umg-512-604.html",
+   "slug": "janitza-umg-512-604",
+   "rs485": false
+  },
+  {
+   "name": "ABB EQmatic",
+   "kategorie": "Smart Meter",
+   "hersteller": "ABB",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/abb-eqmatic.html",
+   "slug": "abb-eqmatic",
+   "rs485": false
+  },
+  {
+   "name": "Sungrow SHxxRT",
+   "kategorie": "Smart Meter",
+   "hersteller": "Sungrow",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sungrow-sh.html",
+   "slug": "sungrow-sh",
+   "rs485": false
+  },
+  {
+   "name": "Sungrow SHxxRS/T",
+   "kategorie": "Smart Meter",
+   "hersteller": "Sungrow",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sungrow-sh.html",
+   "slug": "sungrow-sh",
+   "rs485": false
+  },
+  {
+   "name": "GoodWe Smart Meter ET / EH / BH / BT",
+   "kategorie": "Smart Meter",
+   "hersteller": "GoodWe",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/goodwe-et.html",
+   "slug": "goodwe-et",
+   "rs485": false
+  },
+  {
+   "name": "GoodWe Smart Meter ET",
+   "kategorie": "Smart Meter",
+   "hersteller": "GoodWe",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/goodwe-et-rtu.html",
+   "slug": "goodwe-et-rtu",
+   "rs485": true
+  },
+  {
+   "name": "SolaX Power X1 & X3 Hybrid G3",
+   "kategorie": "Smart Meter",
+   "hersteller": "SolaX",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solax-hybrid.html",
+   "slug": "solax-hybrid",
+   "rs485": false
+  },
+  {
+   "name": "SolaX Power X1 & X3 Hybrid G4",
+   "kategorie": "Smart Meter",
+   "hersteller": "SolaX",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solax-hybrid.html",
+   "slug": "solax-hybrid",
+   "rs485": true
+  },
+  {
+   "name": "hbTec",
+   "kategorie": "Smart Meter",
+   "hersteller": "hbTec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/hbtec-zaehler.html",
+   "slug": "hbtec-zaehler",
+   "rs485": false
+  },
+  {
+   "name": "Schneider Electric PowerTag-Reihe über Panel Server",
+   "kategorie": "Smart Meter",
+   "hersteller": "Schneider Electric",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/schneider-powertag.html",
+   "slug": "schneider-powertag",
+   "rs485": false
+  },
+  {
+   "name": "Schneider Electric iEM3000-Reihe über Panel Server",
+   "kategorie": "Smart Meter",
+   "hersteller": "Schneider Electric",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/schneider-iem3000-panel-server.html",
+   "slug": "schneider-iem3000-panel-server",
+   "rs485": false
+  },
+  {
+   "name": "Schneider Electric iEM3000-Reihe",
+   "kategorie": "Smart Meter",
+   "hersteller": "Schneider Electric",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/schneider-iem3000-rtu.html",
+   "slug": "schneider-iem3000-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Solar-Log PRO380",
+   "kategorie": "Smart Meter",
+   "hersteller": "Solar-Log",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solar-log-pro380.html",
+   "slug": "solar-log-pro380",
+   "rs485": true
+  },
+  {
+   "name": "K'ELECTRIC KE-P-80",
+   "kategorie": "Smart Meter",
+   "hersteller": "K'ELECTRIC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/kelectric-ke-p-80.html",
+   "slug": "kelectric-ke-p-80",
+   "rs485": true
+  },
+  {
+   "name": "VARTA element & pulse",
+   "kategorie": "Smart Meter",
+   "hersteller": "VARTA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/varta-element-pulse.html",
+   "slug": "varta-element-pulse",
+   "rs485": false
+  },
+  {
+   "name": "Studer Innotec next3",
+   "kategorie": "Smart Meter",
+   "hersteller": "Studer Innotec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/studer-innotec-next3.html",
+   "slug": "studer-innotec-next3",
+   "rs485": false
+  },
+  {
+   "name": "MUC.EASY",
+   "kategorie": "Smart Meter",
+   "hersteller": "MUC.EASY",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solvimus-muc-easyplus.html",
+   "slug": "solvimus-muc-easyplus",
+   "rs485": false
+  },
+  {
+   "name": "Sungrow SG",
+   "kategorie": "Smart Meter",
+   "hersteller": "Sungrow",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sungrow-sg.html",
+   "slug": "sungrow-sg",
+   "rs485": false
+  },
+  {
+   "name": "Phoenix Contact Energy Meter EEM-EM3XX",
+   "kategorie": "Smart Meter",
+   "hersteller": "Phoenix Contact",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/phoenix-contact-eem-em3xx.html",
+   "slug": "phoenix-contact-eem-em3xx",
+   "rs485": true
+  },
+  {
+   "name": "Phoenix Contact Energy Meter EEM-MA/MB",
+   "kategorie": "Smart Meter",
+   "hersteller": "Phoenix Contact",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/phoenix-contact-eem-ma-mb.html",
+   "slug": "phoenix-contact-eem-ma-mb",
+   "rs485": false
+  },
+  {
+   "name": "Phoenix Contact EEM-EM357-EE",
+   "kategorie": "Smart Meter",
+   "hersteller": "Phoenix Contact",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/phoenix-eem-em357.html",
+   "slug": "phoenix-eem-em357",
+   "rs485": true
+  },
+  {
+   "name": "SMA EnergyMeter-20",
+   "kategorie": "Smart Meter",
+   "hersteller": "SMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sma-energy-meter-20.html",
+   "slug": "sma-energy-meter-20",
+   "rs485": false
+  },
+  {
+   "name": "SMA Sunny Home Manager 2.0",
+   "kategorie": "Smart Meter",
+   "hersteller": "SMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sma-sunny-home-manager.html",
+   "slug": "sma-sunny-home-manager",
+   "rs485": false
+  },
+  {
+   "name": "SMA Data Manager",
+   "kategorie": "Smart Meter",
+   "hersteller": "SMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sma-data-manager.html",
+   "slug": "sma-data-manager",
+   "rs485": false
+  },
+  {
+   "name": "SMA Tripower Smart Energy",
+   "kategorie": "Smart Meter",
+   "hersteller": "SMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sma-tripower-smart-energy.html",
+   "slug": "sma-tripower-smart-energy",
+   "rs485": false
+  },
+  {
+   "name": "SolarMax Power Meter +",
+   "kategorie": "Smart Meter",
+   "hersteller": "SolarMax",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solarmax-power-meter-plus.html",
+   "slug": "solarmax-power-meter-plus",
+   "rs485": false
+  },
+  {
+   "name": "ABB B/D-Series",
+   "kategorie": "Smart Meter",
+   "hersteller": "ABB",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/abb-b-series-rtu.html",
+   "slug": "abb-b-series-rtu",
+   "rs485": true
+  },
+  {
+   "name": "UPM Algodue UPM 209",
+   "kategorie": "Smart Meter",
+   "hersteller": "UPM",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/algodue-upm-209.html",
+   "slug": "algodue-upm-209",
+   "rs485": false
+  },
+  {
+   "name": "Waterkotte Smart Controller",
+   "kategorie": "Smart Meter",
+   "hersteller": "Waterkotte",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/waterkotte-smart-controller.html",
+   "slug": "waterkotte-smart-controller",
+   "rs485": false
+  },
+  {
+   "name": "Enphase IQ Gateway Metered",
+   "kategorie": "Smart Meter",
+   "hersteller": "Enphase",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/enphase-iq-gateway.html",
+   "slug": "enphase-iq-gateway",
+   "rs485": false
+  },
+  {
+   "name": "SolarMax MAX.STORAGE Ultimate",
+   "kategorie": "Smart Meter",
+   "hersteller": "SolarMax",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solarmax-max-storage-ultimate.html",
+   "slug": "solarmax-max-storage-ultimate",
+   "rs485": false
+  },
+  {
+   "name": "DZG MDVH 4006",
+   "kategorie": "Smart Meter",
+   "hersteller": "DZG",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/dzg-dvh-mdvh.html",
+   "slug": "dzg-dvh-mdvh",
+   "rs485": true
+  },
+  {
+   "name": "DZG DVH 4013",
+   "kategorie": "Smart Meter",
+   "hersteller": "DZG",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/dzg-dvh-mdvh.html",
+   "slug": "dzg-dvh-mdvh",
+   "rs485": true
+  },
+  {
+   "name": "Fox ESS AIO H3",
+   "kategorie": "Smart Meter",
+   "hersteller": "Fox ESS",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fox-ess-rtu.html",
+   "slug": "fox-ess-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Fox ESS AIO H3 PRO",
+   "kategorie": "Smart Meter",
+   "hersteller": "Fox ESS",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fox-ess-rtu.html",
+   "slug": "fox-ess-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Sonnenkraft SKHWR Hybrid-Wechselrichter",
+   "kategorie": "Smart Meter",
+   "hersteller": "Sonnenkraft",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sonnenkraft-skhwr.html",
+   "slug": "sonnenkraft-skhwr",
+   "rs485": true
+  },
+  {
+   "name": "Eastron SDM 630",
+   "kategorie": "Smart Meter",
+   "hersteller": "Eastron",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/eastron-sdm-rtu.html",
+   "slug": "eastron-sdm-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Controlin SKD-103-ME",
+   "kategorie": "Smart Meter",
+   "hersteller": "Controlin",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/controlin-skd-103-me.html",
+   "slug": "controlin-skd-103-me",
+   "rs485": false
+  },
+  {
+   "name": "Controlin SKD-103-M/LM",
+   "kategorie": "Smart Meter",
+   "hersteller": "Controlin",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/controlin-skd-rtu.html",
+   "slug": "controlin-skd-rtu",
+   "rs485": true
+  },
+  {
+   "name": "KOSTAL KEM Serie",
+   "kategorie": "Smart Meter",
+   "hersteller": "KOSTAL",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/kostal-kem-rtu.html",
+   "slug": "kostal-kem-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Eastron SDM 72D",
+   "kategorie": "Smart Meter",
+   "hersteller": "Eastron",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/eastron-sdm-rtu.html",
+   "slug": "eastron-sdm-rtu",
+   "rs485": true
+  },
+  {
+   "name": "CHINT DTSU666",
+   "kategorie": "Smart Meter",
+   "hersteller": "CHINT",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/chint-dtsu666-rtu.html",
+   "slug": "chint-dtsu666-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Growatt MID, MOD & SPH",
+   "kategorie": "Smart Meter",
+   "hersteller": "Growatt",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/growatt-rtu.html",
+   "slug": "growatt-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Solinteg MHT",
+   "kategorie": "Smart Meter",
+   "hersteller": "Solinteg",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solinteg-mht.html",
+   "slug": "solinteg-mht",
+   "rs485": false
+  },
+  {
+   "name": "Deye SUN 5-50K-SG Low Voltage",
+   "kategorie": "Smart Meter",
+   "hersteller": "Deye",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/deye-sun-sg.html",
+   "slug": "deye-sun-sg",
+   "rs485": true
+  },
+  {
+   "name": "Deye SUN 5-50K-SG High Voltage",
+   "kategorie": "Smart Meter",
+   "hersteller": "Deye",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/deye-sun-sg.html",
+   "slug": "deye-sun-sg",
+   "rs485": true
+  },
+  {
+   "name": "Jinko RTU High Voltage",
+   "kategorie": "Smart Meter",
+   "hersteller": "Jinko",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/jinko-hv-rtu.html",
+   "slug": "jinko-hv-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Solis Hybrid",
+   "kategorie": "Smart Meter",
+   "hersteller": "Solis",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solis-hybrid-rtu.html",
+   "slug": "solis-hybrid-rtu",
+   "rs485": true
+  },
+  {
+   "name": "LEDVANCE Hybrid",
+   "kategorie": "Smart Meter",
+   "hersteller": "LEDVANCE",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ledvance-hybrid.html",
+   "slug": "ledvance-hybrid",
+   "rs485": true
+  },
+  {
+   "name": "AXITEC AXIhycon 5H-10H, 12-20H, 29.9H-50H",
+   "kategorie": "Smart Meter",
+   "hersteller": "AXITEC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/axitec-axihycon.html",
+   "slug": "axitec-axihycon",
+   "rs485": true
+  },
+  {
+   "name": "M-TEC Energy Butler GEN2",
+   "kategorie": "Smart Meter",
+   "hersteller": "M-TEC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mtec-energy-butler-gen2.html",
+   "slug": "mtec-energy-butler-gen2",
+   "rs485": true
+  },
+  {
+   "name": "M-TEC Energy Butler GEN3",
+   "kategorie": "Smart Meter",
+   "hersteller": "M-TEC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mtec-energy-butler.html",
+   "slug": "mtec-energy-butler",
+   "rs485": true
+  },
+  {
+   "name": "Swaytronic Hybrid Smartinverter",
+   "kategorie": "Smart Meter",
+   "hersteller": "Swaytronic",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/swaytronic.html",
+   "slug": "swaytronic",
+   "rs485": false
+  },
+  {
+   "name": "whatwatt Go",
+   "kategorie": "Smart Meter",
+   "hersteller": "whatwatt",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/whatwatt-go.html",
+   "slug": "whatwatt-go",
+   "rs485": false
+  },
+  {
+   "name": "whatwatt Go (Cloud)",
+   "kategorie": "Smart Meter",
+   "hersteller": "whatwatt",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/whatwatt-go-cloud.html",
+   "slug": "whatwatt-go-cloud",
+   "rs485": false
+  },
+  {
+   "name": "Sigenergy SigenStor",
+   "kategorie": "Smart Meter",
+   "hersteller": "Sigenergy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sigenergy.html",
+   "slug": "sigenergy",
+   "rs485": false
+  },
+  {
+   "name": "Solplanet",
+   "kategorie": "Smart Meter",
+   "hersteller": "Solplanet",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solplanet-asw.html",
+   "slug": "solplanet-asw",
+   "rs485": true
+  },
+  {
+   "name": "Trina Solar Solar",
+   "kategorie": "Smart Meter",
+   "hersteller": "Trina Solar",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/trina-nexeos.html",
+   "slug": "trina-nexeos",
+   "rs485": true
+  },
+  {
+   "name": "AlphaESS STORION-M30/M50",
+   "kategorie": "Smart Meter",
+   "hersteller": "AlphaESS",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/alpha-ess.html",
+   "slug": "alpha-ess",
+   "rs485": false
+  },
+  {
+   "name": "Senmarck Smart Meter",
+   "kategorie": "Smart Meter",
+   "hersteller": "Senmarck",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/senmarck.html",
+   "slug": "senmarck",
+   "rs485": true
+  },
+  {
+   "name": "Fenecon",
+   "kategorie": "Smart Meter",
+   "hersteller": "FENECON",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fenecon-home.html",
+   "slug": "fenecon-home",
+   "rs485": false
+  },
+  {
+   "name": "Ubbink BESS 1.0",
+   "kategorie": "Smart Meter",
+   "hersteller": "Ubbink",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ubbink-bess.html",
+   "slug": "ubbink-bess",
+   "rs485": true
+  },
+  {
+   "name": "Bridge Smart Meter",
+   "kategorie": "Smart Meter",
+   "hersteller": "Bridge",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/bridge-smart-meter.html",
+   "slug": "bridge-smart-meter",
+   "rs485": false
+  },
+  {
+   "name": "Eaton xStorage Hybrid",
+   "kategorie": "Smart Meter",
+   "hersteller": "Eaton",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/eaton-xstorage-hybrid.html",
+   "slug": "eaton-xstorage-hybrid",
+   "rs485": true
+  },
+  {
+   "name": "WAGO MID & METAS",
+   "kategorie": "Smart Meter",
+   "hersteller": "WAGO",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/wago-mid-metas.html",
+   "slug": "wago-mid-metas",
+   "rs485": true
+  },
+  {
+   "name": "ecocoach",
+   "kategorie": "Smart Meter",
+   "hersteller": "ecocoach",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ecocoach.html",
+   "slug": "ecocoach",
+   "rs485": false
+  },
+  {
+   "name": "neoom BEAAM",
+   "kategorie": "Smart Meter",
+   "hersteller": "neoom",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/neoom-beaam.html",
+   "slug": "neoom-beaam",
+   "rs485": false
+  },
+  {
+   "name": "SMARTFOX Pro",
+   "kategorie": "Smart Meter",
+   "hersteller": "SMARTFOX",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/smartfox-pro.html",
+   "slug": "smartfox-pro",
+   "rs485": false
+  },
+  {
+   "name": "Sunwoda SunESS Power All-in-One",
+   "kategorie": "Smart Meter",
+   "hersteller": "Sunwoda",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sunwoda-suness.html",
+   "slug": "sunwoda-suness",
+   "rs485": true
+  },
+  {
+   "name": "SMARTFOX Energy Meter 3ph",
+   "kategorie": "Smart Meter",
+   "hersteller": "SMARTFOX",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/smartfox-energy-meter-rtu.html",
+   "slug": "smartfox-energy-meter-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Strong Energy ALFRED",
+   "kategorie": "Smart Meter",
+   "hersteller": "Strong Energy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/strong-energy-alfred.html",
+   "slug": "strong-energy-alfred",
+   "rs485": true
+  },
+  {
+   "name": "EcoFlow Power Ocean Plus",
+   "kategorie": "Smart Meter",
+   "hersteller": "EcoFlow",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ecoflow-powerocean-plus.html",
+   "slug": "ecoflow-powerocean-plus",
+   "rs485": false
+  },
+  {
+   "name": "KEBA KeContact P30",
+   "kategorie": "Wallbox",
+   "hersteller": "KEBA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/keba-kecontact.html",
+   "slug": "keba-kecontact",
+   "rs485": false
+  },
+  {
+   "name": "KEBA KeContact P40, P40 Pro",
+   "kategorie": "Wallbox",
+   "hersteller": "KEBA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/keba-kecontact.html",
+   "slug": "keba-kecontact",
+   "rs485": false
+  },
+  {
+   "name": "SolarEdge EV Charger",
+   "kategorie": "Wallbox",
+   "hersteller": "SolarEdge",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solaredge-ev-charger.html",
+   "slug": "solaredge-ev-charger",
+   "rs485": false
+  },
+  {
+   "name": "go-eCharger HOME+",
+   "kategorie": "Wallbox",
+   "hersteller": "go-e",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/go-e-charger.html",
+   "slug": "go-e-charger",
+   "rs485": false
+  },
+  {
+   "name": "go-eCharger HOME+ CM-03/Gemini & Gemini flex",
+   "kategorie": "Wallbox",
+   "hersteller": "go-e",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/go-e-charger.html",
+   "slug": "go-e-charger",
+   "rs485": false
+  },
+  {
+   "name": "Etrel INCH Home",
+   "kategorie": "Wallbox",
+   "hersteller": "Etrel",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/etrel-inch.html",
+   "slug": "etrel-inch",
+   "rs485": false
+  },
+  {
+   "name": "Wallbe Eco 2.0",
+   "kategorie": "Wallbox",
+   "hersteller": "Wallbe",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/wallbe-eco.html",
+   "slug": "wallbe-eco",
+   "rs485": false
+  },
+  {
+   "name": "Alfen EVE Single",
+   "kategorie": "Wallbox",
+   "hersteller": "Alfen",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/alfen-eve.html",
+   "slug": "alfen-eve",
+   "rs485": false
+  },
+  {
+   "name": "Alfen EVE Double",
+   "kategorie": "Wallbox",
+   "hersteller": "Alfen",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/alfen-eve.html",
+   "slug": "alfen-eve",
+   "rs485": false
+  },
+  {
+   "name": "easee Charge, Charge Core, Charge Pro, Charge Home, Charge Lite, Charge Up, Charge Max",
+   "kategorie": "Wallbox",
+   "hersteller": "easee",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/easee.html",
+   "slug": "easee",
+   "rs485": false
+  },
+  {
+   "name": "Zaptec Home, Pro",
+   "kategorie": "Wallbox",
+   "hersteller": "Zaptec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/zaptec.html",
+   "slug": "zaptec",
+   "rs485": false
+  },
+  {
+   "name": "Zaptec Go",
+   "kategorie": "Wallbox",
+   "hersteller": "Zaptec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/zaptec.html",
+   "slug": "zaptec",
+   "rs485": false
+  },
+  {
+   "name": "Zaptec Go 2",
+   "kategorie": "Wallbox",
+   "hersteller": "Zaptec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/zaptec.html",
+   "slug": "zaptec",
+   "rs485": false
+  },
+  {
+   "name": "ABB Terra AC MID",
+   "kategorie": "Wallbox",
+   "hersteller": "ABB",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/abb-terra-ac.html",
+   "slug": "abb-terra-ac",
+   "rs485": false
+  },
+  {
+   "name": "Weidmüller Business",
+   "kategorie": "Wallbox",
+   "hersteller": "Weidmüller",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/weidmueller-ac-smart.html",
+   "slug": "weidmueller-ac-smart",
+   "rs485": false
+  },
+  {
+   "name": "Weidmüller AC Smart Eco",
+   "kategorie": "Wallbox",
+   "hersteller": "Weidmüller",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/weidmueller-ac-smart-business.html",
+   "slug": "weidmueller-ac-smart-business",
+   "rs485": false
+  },
+  {
+   "name": "Weidmüller AC Smart Value & Advanced",
+   "kategorie": "Wallbox",
+   "hersteller": "Weidmüller",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/weidmueller-ac-smart-business.html",
+   "slug": "weidmueller-ac-smart-business",
+   "rs485": false
+  },
+  {
+   "name": "Mennekes AMTRON Xtra, Premium",
+   "kategorie": "Wallbox",
+   "hersteller": "Mennekes",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mennekes-amtron.html",
+   "slug": "mennekes-amtron",
+   "rs485": false
+  },
+  {
+   "name": "Mennekes AMTRON Professional",
+   "kategorie": "Wallbox",
+   "hersteller": "Mennekes",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mennekes-amtron.html",
+   "slug": "mennekes-amtron",
+   "rs485": false
+  },
+  {
+   "name": "Mennekes AMEDIO Professional",
+   "kategorie": "Wallbox",
+   "hersteller": "Mennekes",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mennekes-amtron.html",
+   "slug": "mennekes-amtron",
+   "rs485": false
+  },
+  {
+   "name": "Mennekes AMTRON 4You 5xx-7xx",
+   "kategorie": "Wallbox",
+   "hersteller": "Mennekes",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mennekes-amtron.html",
+   "slug": "mennekes-amtron",
+   "rs485": false
+  },
+  {
+   "name": "Wallbe Pro",
+   "kategorie": "Wallbox",
+   "hersteller": "Wallbe",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/wallbe-eco.html",
+   "slug": "wallbe-eco",
+   "rs485": false
+  },
+  {
+   "name": "Juice Charger me",
+   "kategorie": "Wallbox",
+   "hersteller": "Juice",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/juice-charger-me.html",
+   "slug": "juice-charger-me",
+   "rs485": false
+  },
+  {
+   "name": "Webasto Live",
+   "kategorie": "Wallbox",
+   "hersteller": "Webasto",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/webasto-live.html",
+   "slug": "webasto-live",
+   "rs485": false
+  },
+  {
+   "name": "Schneider Electric EVlink",
+   "kategorie": "Wallbox",
+   "hersteller": "Schneider Electric",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/schneider-evlink.html",
+   "slug": "schneider-evlink",
+   "rs485": false
+  },
+  {
+   "name": "Optec Wallbox GLB+",
+   "kategorie": "Wallbox",
+   "hersteller": "Optec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/garo-optec.html",
+   "slug": "garo-optec",
+   "rs485": false
+  },
+  {
+   "name": "GARO GLB+, eBox",
+   "kategorie": "Wallbox",
+   "hersteller": "GARO",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/garo-optec.html",
+   "slug": "garo-optec",
+   "rs485": false
+  },
+  {
+   "name": "smart-me Pico",
+   "kategorie": "Wallbox",
+   "hersteller": "smart-me",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/smart-me-pico.html",
+   "slug": "smart-me-pico",
+   "rs485": false
+  },
+  {
+   "name": "Compleo eBOX",
+   "kategorie": "Wallbox",
+   "hersteller": "Compleo",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/compleo-innogy-ebox.html",
+   "slug": "compleo-innogy-ebox",
+   "rs485": false
+  },
+  {
+   "name": "Phoenix Contact CHARX",
+   "kategorie": "Wallbox",
+   "hersteller": "Phoenix Contact",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/phoenix-charx.html",
+   "slug": "phoenix-charx",
+   "rs485": false
+  },
+  {
+   "name": "Schneider Electric EVlink Pro AC",
+   "kategorie": "Wallbox",
+   "hersteller": "Schneider Electric",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/schneider-evlink-pro-ac.html",
+   "slug": "schneider-evlink-pro-ac",
+   "rs485": false
+  },
+  {
+   "name": "Vestel EVC04",
+   "kategorie": "Wallbox",
+   "hersteller": "Vestel",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/vestel-evc04.html",
+   "slug": "vestel-evc04",
+   "rs485": false
+  },
+  {
+   "name": "Webasto Unite",
+   "kategorie": "Wallbox",
+   "hersteller": "Webasto",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/webasto.html",
+   "slug": "webasto",
+   "rs485": false
+  },
+  {
+   "name": "Webasto Next",
+   "kategorie": "Wallbox",
+   "hersteller": "Webasto",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/webasto-next.html",
+   "slug": "webasto-next",
+   "rs485": false
+  },
+  {
+   "name": "Mennekes AMTRON",
+   "kategorie": "Wallbox",
+   "hersteller": "Mennekes",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mennekes-rtu.html",
+   "slug": "mennekes-rtu",
+   "rs485": true
+  },
+  {
+   "name": "OCPP (herstellerunabhängig) Alle OCPP-fähigen Ladestationen",
+   "kategorie": "Wallbox",
+   "hersteller": "OCPP (herstellerunabhängig)",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "EV Buddy Smart",
+   "kategorie": "Wallbox",
+   "hersteller": "EV Buddy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ev-buddy-smart.html",
+   "slug": "ev-buddy-smart",
+   "rs485": false
+  },
+  {
+   "name": "Charger",
+   "kategorie": "Wallbox",
+   "hersteller": "Charge Amps",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/charge-amps.html",
+   "slug": "charge-amps",
+   "rs485": false
+  },
+  {
+   "name": "ABL eMH2, eM4",
+   "kategorie": "Wallbox",
+   "hersteller": "ABL",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/abl-emh2-em4.html",
+   "slug": "abl-emh2-em4",
+   "rs485": false
+  },
+  {
+   "name": "NRGkick Gen2",
+   "kategorie": "Wallbox",
+   "hersteller": "NRGkick",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/nrgkick.html",
+   "slug": "nrgkick",
+   "rs485": false
+  },
+  {
+   "name": "Partino Singly ONE",
+   "kategorie": "Wallbox",
+   "hersteller": "Partino",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/partino-singly-one.html",
+   "slug": "partino-singly-one",
+   "rs485": false
+  },
+  {
+   "name": "Volkswagen ID. Charger Connect 1, Pro 1",
+   "kategorie": "Wallbox",
+   "hersteller": "Volkswagen",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elli-id-charger.html",
+   "slug": "elli-id-charger",
+   "rs485": false
+  },
+  {
+   "name": "EVBox Livo",
+   "kategorie": "Wallbox",
+   "hersteller": "EVBox",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elli-id-charger.html",
+   "slug": "elli-id-charger",
+   "rs485": false
+  },
+  {
+   "name": "Hardy Barth cPµ2, cPH2 & cPP2",
+   "kategorie": "Wallbox",
+   "hersteller": "Hardy Barth",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/hardy-barth.html",
+   "slug": "hardy-barth",
+   "rs485": false
+  },
+  {
+   "name": "Clemap Floem Ladepunkt",
+   "kategorie": "Wallbox",
+   "hersteller": "Clemap",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/clemap-floem.html",
+   "slug": "clemap-floem",
+   "rs485": false
+  },
+  {
+   "name": "SMARTFOX Pro Charger GEN1",
+   "kategorie": "Wallbox",
+   "hersteller": "SMARTFOX",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/smartfox-pro-charger.html",
+   "slug": "smartfox-pro-charger",
+   "rs485": true
+  },
+  {
+   "name": "Peblar Home, Business",
+   "kategorie": "Wallbox",
+   "hersteller": "Peblar",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/peblar.html",
+   "slug": "peblar",
+   "rs485": false
+  },
+  {
+   "name": "Dazebox Home",
+   "kategorie": "Wallbox",
+   "hersteller": "Dazebox",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/dazebox-home.html",
+   "slug": "dazebox-home",
+   "rs485": false
+  },
+  {
+   "name": "Hager witty plus",
+   "kategorie": "Wallbox",
+   "hersteller": "Hager",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/hager-witty-plus.html",
+   "slug": "hager-witty-plus",
+   "rs485": false
+  },
+  {
+   "name": "easee circuit",
+   "kategorie": "Ladesystem",
+   "hersteller": "easee",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/easee-circuit.html",
+   "slug": "easee-circuit",
+   "rs485": false
+  },
+  {
+   "name": "Zaptec circuit",
+   "kategorie": "Ladesystem",
+   "hersteller": "Zaptec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/zaptec.html",
+   "slug": "zaptec",
+   "rs485": false
+  },
+  {
+   "name": "Alfen Smart Charging Netzwerk (SCN)",
+   "kategorie": "Ladesystem",
+   "hersteller": "Alfen",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/alfen-scn.html",
+   "slug": "alfen-scn",
+   "rs485": false
+  },
+  {
+   "name": "KEBA via OCPP",
+   "kategorie": "Ladesystem",
+   "hersteller": "KEBA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "smart-me Plug",
+   "kategorie": "Smart Plug",
+   "hersteller": "smart-me",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/smart-me-plug.html",
+   "slug": "smart-me-plug",
+   "rs485": false
+  },
+  {
+   "name": "myStrom Energy Control Switch",
+   "kategorie": "Smart Plug",
+   "hersteller": "myStrom",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mystrom-energy-control-switch.html",
+   "slug": "mystrom-energy-control-switch",
+   "rs485": false
+  },
+  {
+   "name": "myStrom WiFi Switch Zero",
+   "kategorie": "Smart Plug",
+   "hersteller": "myStrom",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mystrom-wifi-switch-zero.html",
+   "slug": "mystrom-wifi-switch-zero",
+   "rs485": false
+  },
+  {
+   "name": "Tasmota flashed",
+   "kategorie": "Smart Plug",
+   "hersteller": "Tasmota",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/tasmota.html",
+   "slug": "tasmota",
+   "rs485": false
+  },
+  {
+   "name": "Shelly (Plus) Plug S",
+   "kategorie": "Smart Plug",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-plug-s.html",
+   "slug": "shelly-plug-s",
+   "rs485": false
+  },
+  {
+   "name": "Shelly (Plus) Plug S Gen3",
+   "kategorie": "Smart Plug",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-plug-s.html",
+   "slug": "shelly-plug-s",
+   "rs485": false
+  },
+  {
+   "name": "BYD Victron Energy GX",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "BYD",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/victron-venus-gx.html",
+   "slug": "victron-venus-gx",
+   "rs485": false
+  },
+  {
+   "name": "sonnenBatterie",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "sonnenBatterie",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sonnenbatterie.html",
+   "slug": "sonnenbatterie",
+   "rs485": false
+  },
+  {
+   "name": "sonnenBatterie 10",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "sonnenBatterie",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sonnenbatterie.html",
+   "slug": "sonnenbatterie",
+   "rs485": false
+  },
+  {
+   "name": "GREENROCK energy storage",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "GREENROCK",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/greenrock.html",
+   "slug": "greenrock",
+   "rs485": false
+  },
+  {
+   "name": "VARTA element, pulse & flex storage",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "VARTA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/varta.html",
+   "slug": "varta",
+   "rs485": false
+  },
+  {
+   "name": "Fronius Galvo, GEN24, Hybrid, Symo, Tauro, Verto",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fronius-solar-api.html",
+   "slug": "fronius-solar-api",
+   "rs485": false
+  },
+  {
+   "name": "Fronius GEN24, Hybrid",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fronius-gen24-modbus.html",
+   "slug": "fronius-gen24-modbus",
+   "rs485": false
+  },
+  {
+   "name": "SolarEdge StoreEdge SE HD",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "SolarEdge",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solaredge.html",
+   "slug": "solaredge",
+   "rs485": false
+  },
+  {
+   "name": "E3/DC Batterie",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "E3/DC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/e3dc.html",
+   "slug": "e3dc",
+   "rs485": false
+  },
+  {
+   "name": "Solarwatt MyReserve",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Solarwatt",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solarwatt-myreserve.html",
+   "slug": "solarwatt-myreserve",
+   "rs485": false
+  },
+  {
+   "name": "Powerball Systemspeicher",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Powerball",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/powerball.html",
+   "slug": "powerball",
+   "rs485": false
+  },
+  {
+   "name": "SMA Sunny Island",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "SMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sma-sunny-boy-storage.html",
+   "slug": "sma-sunny-boy-storage",
+   "rs485": false
+  },
+  {
+   "name": "SMA Sunny Boy Storage",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "SMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sma-sunny-boy-storage.html",
+   "slug": "sma-sunny-boy-storage",
+   "rs485": false
+  },
+  {
+   "name": "RCT Power Storage",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "RCT",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/rct-power.html",
+   "slug": "rct-power",
+   "rs485": false
+  },
+  {
+   "name": "LG ESS HOME 8/10",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "LG",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/lg-ess-home.html",
+   "slug": "lg-ess-home",
+   "rs485": false
+  },
+  {
+   "name": "ADS-TEC StoraXe® Home & Small Business",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "ADS-TEC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/adstec-storaxe.html",
+   "slug": "adstec-storaxe",
+   "rs485": false
+  },
+  {
+   "name": "KOSTAL PIKO BA",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "KOSTAL",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/kostal-piko.html",
+   "slug": "kostal-piko",
+   "rs485": false
+  },
+  {
+   "name": "neoom KJUUBE",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "neoom",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/neoom-beaam.html",
+   "slug": "neoom-beaam",
+   "rs485": false
+  },
+  {
+   "name": "Huawei LUNA2000",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Huawei",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/huawei-sun2000.html",
+   "slug": "huawei-sun2000",
+   "rs485": false
+  },
+  {
+   "name": "Huawei SmartLogger3000",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Huawei",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/huawei-smartlogger3000.html",
+   "slug": "huawei-smartlogger3000",
+   "rs485": false
+  },
+  {
+   "name": "Huawei EMMA",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Huawei",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/huawei-emma.html",
+   "slug": "huawei-emma",
+   "rs485": false
+  },
+  {
+   "name": "Batteriemessung Shelly 3EM",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-3em.html",
+   "slug": "shelly-3em",
+   "rs485": false
+  },
+  {
+   "name": "Batteriemessung Shelly Pro 3EM",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-3em.html",
+   "slug": "shelly-pro-3em",
+   "rs485": false
+  },
+  {
+   "name": "Batteriemessung Smart-me",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "smart-me",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/smart-me-cloud.html",
+   "slug": "smart-me-cloud",
+   "rs485": false
+  },
+  {
+   "name": "Batteriemessung Solar-Log Pro 380",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Solar-Log",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solar-log-pro380.html",
+   "slug": "solar-log-pro380",
+   "rs485": false
+  },
+  {
+   "name": "Batteriemessung Shelly 1PM",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-plus-1pm.html",
+   "slug": "shelly-plus-1pm",
+   "rs485": false
+  },
+  {
+   "name": "Batteriemessung Shelly Pro 1PM",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-1pm.html",
+   "slug": "shelly-pro-1pm",
+   "rs485": false
+  },
+  {
+   "name": "Janitza UMG 512 PRO, 604",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Janitza",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/janitza-umg-512-604.html",
+   "slug": "janitza-umg-512-604",
+   "rs485": false
+  },
+  {
+   "name": "Sungrow SHxxRT",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Sungrow",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sungrow-sh.html",
+   "slug": "sungrow-sh",
+   "rs485": false
+  },
+  {
+   "name": "Sungrow SHxxRS/T",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Sungrow",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sungrow-sh.html",
+   "slug": "sungrow-sh",
+   "rs485": false
+  },
+  {
+   "name": "GoodWe ET / EH / BH / BT 5-10kW",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "GoodWe",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/goodwe-et.html",
+   "slug": "goodwe-et",
+   "rs485": false
+  },
+  {
+   "name": "GoodWe ET",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "GoodWe",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/goodwe-et-rtu.html",
+   "slug": "goodwe-et-rtu",
+   "rs485": true
+  },
+  {
+   "name": "SolaX Power X1 & X3 Hybrid G3",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "SolaX",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solax-hybrid.html",
+   "slug": "solax-hybrid",
+   "rs485": false
+  },
+  {
+   "name": "SolaX Power X1 & X3 Hybrid G4",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "SolaX",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solax-hybrid.html",
+   "slug": "solax-hybrid",
+   "rs485": true
+  },
+  {
+   "name": "ecocoach",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "ecocoach",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ecocoach.html",
+   "slug": "ecocoach",
+   "rs485": false
+  },
+  {
+   "name": "Sofar HYD 5-20KTL-3PH",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Sofar",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sofar-hyd-5-20ktl.html",
+   "slug": "sofar-hyd-5-20ktl",
+   "rs485": true
+  },
+  {
+   "name": "SolarMax MAX.STORAGE Ultimate",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "SolarMax",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solarmax-max-storage-ultimate.html",
+   "slug": "solarmax-max-storage-ultimate",
+   "rs485": false
+  },
+  {
+   "name": "Studer Innotec next3",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Studer Innotec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/studer-innotec-next3.html",
+   "slug": "studer-innotec-next3",
+   "rs485": false
+  },
+  {
+   "name": "SMA Tripower Smart Energy",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "SMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sma-tripower-smart-energy.html",
+   "slug": "sma-tripower-smart-energy",
+   "rs485": false
+  },
+  {
+   "name": "SMA Data Manager",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "SMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sma-data-manager.html",
+   "slug": "sma-data-manager",
+   "rs485": false
+  },
+  {
+   "name": "modual Basic / Lite AC",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "modual",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/modual.html",
+   "slug": "modual",
+   "rs485": false
+  },
+  {
+   "name": "Fox ESS AIO H3",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Fox ESS",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fox-ess-rtu.html",
+   "slug": "fox-ess-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Fox ESS AIO H3 PRO",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Fox ESS",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fox-ess-rtu.html",
+   "slug": "fox-ess-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Sonnenkraft SKHWR Hybrid-Wechselrichter",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Sonnenkraft",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sonnenkraft-skhwr.html",
+   "slug": "sonnenkraft-skhwr",
+   "rs485": true
+  },
+  {
+   "name": "Solinteg MHT",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Solinteg",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solinteg-mht.html",
+   "slug": "solinteg-mht",
+   "rs485": false
+  },
+  {
+   "name": "Growatt MID, MOD & SPH",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Growatt",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/growatt-rtu.html",
+   "slug": "growatt-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Deye SUN 5-50K-SG Low Voltage",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Deye",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/deye-sun-sg.html",
+   "slug": "deye-sun-sg",
+   "rs485": true
+  },
+  {
+   "name": "Deye SUN 5-50K-SG High Voltage",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Deye",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/deye-sun-sg.html",
+   "slug": "deye-sun-sg",
+   "rs485": true
+  },
+  {
+   "name": "Jinko RTU High Voltage",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Jinko",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/jinko-hv-rtu.html",
+   "slug": "jinko-hv-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Solis Hybrid",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Solis",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solis-hybrid-rtu.html",
+   "slug": "solis-hybrid-rtu",
+   "rs485": true
+  },
+  {
+   "name": "LEDVANCE Hybrid",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "LEDVANCE",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ledvance-hybrid.html",
+   "slug": "ledvance-hybrid",
+   "rs485": true
+  },
+  {
+   "name": "AXITEC AXIhycon 5H-10H, 12-20H, 29.9H-50H",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "AXITEC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/axitec-axihycon.html",
+   "slug": "axitec-axihycon",
+   "rs485": true
+  },
+  {
+   "name": "M-TEC Energy Butler GEN2",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "M-TEC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mtec-energy-butler-gen2.html",
+   "slug": "mtec-energy-butler-gen2",
+   "rs485": true
+  },
+  {
+   "name": "M-TEC Energy Butler GEN3",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "M-TEC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mtec-energy-butler.html",
+   "slug": "mtec-energy-butler",
+   "rs485": true
+  },
+  {
+   "name": "Swaytronic Hybrid Smartinverter",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Swaytronic",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/swaytronic.html",
+   "slug": "swaytronic",
+   "rs485": false
+  },
+  {
+   "name": "Pixii PowerShaper XL",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Pixii",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/pixii-powershaper.html",
+   "slug": "pixii-powershaper",
+   "rs485": false
+  },
+  {
+   "name": "Enphase IQ Gateway Metered",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Enphase",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/enphase-iq-gateway.html",
+   "slug": "enphase-iq-gateway",
+   "rs485": false
+  },
+  {
+   "name": "SAX Power Home",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "SAX",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sax-power-home.html",
+   "slug": "sax-power-home",
+   "rs485": false
+  },
+  {
+   "name": "Sigenergy SigenStor",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Sigenergy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sigenergy.html",
+   "slug": "sigenergy",
+   "rs485": false
+  },
+  {
+   "name": "Solplanet ASW T2/T3",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Solplanet",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solplanet-asw.html",
+   "slug": "solplanet-asw",
+   "rs485": true
+  },
+  {
+   "name": "Trina Solar Nexeos",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Trina Solar",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/trina-nexeos.html",
+   "slug": "trina-nexeos",
+   "rs485": true
+  },
+  {
+   "name": "AlphaESS STORION-M30/M50",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "AlphaESS",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/alpha-ess.html",
+   "slug": "alpha-ess",
+   "rs485": false
+  },
+  {
+   "name": "Senmarck Batteriespeicher",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Senmarck",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/senmarck.html",
+   "slug": "senmarck",
+   "rs485": true
+  },
+  {
+   "name": "Fenecon",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "FENECON",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fenecon-home.html",
+   "slug": "fenecon-home",
+   "rs485": false
+  },
+  {
+   "name": "Ubbink BESS 1.0",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Ubbink",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ubbink-bess.html",
+   "slug": "ubbink-bess",
+   "rs485": true
+  },
+  {
+   "name": "Eaton xStorage Hybrid",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Eaton",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/eaton-xstorage-hybrid.html",
+   "slug": "eaton-xstorage-hybrid",
+   "rs485": true
+  },
+  {
+   "name": "neoom BEAAM",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "neoom",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/neoom-beaam.html",
+   "slug": "neoom-beaam",
+   "rs485": false
+  },
+  {
+   "name": "Sunwoda SunESS Power All-in-One",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Sunwoda",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sunwoda-suness.html",
+   "slug": "sunwoda-suness",
+   "rs485": true
+  },
+  {
+   "name": "Strong Energy ALFRED",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Strong Energy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/strong-energy-alfred.html",
+   "slug": "strong-energy-alfred",
+   "rs485": true
+  },
+  {
+   "name": "EcoFlow Power Ocean Plus",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "EcoFlow",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ecoflow-powerocean-plus.html",
+   "slug": "ecoflow-powerocean-plus",
+   "rs485": false
+  },
+  {
+   "name": "GUDE expert Net Control 2302",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "GUDE",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/gude-2302.html",
+   "slug": "gude-2302",
+   "rs485": false
+  },
+  {
+   "name": "smart-me Relais am smart-me Cloud",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "smart-me",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/smart-me-relais.html",
+   "slug": "smart-me-relais",
+   "rs485": false
+  },
+  {
+   "name": "GUDE 2312/2314",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "GUDE",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/gude-2312-relais.html",
+   "slug": "gude-2312-relais",
+   "rs485": false
+  },
+  {
+   "name": "Rutenbeck TCR IP 4",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Rutenbeck",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/rutenbeck-tcr-ip-4.html",
+   "slug": "rutenbeck-tcr-ip-4",
+   "rs485": false
+  },
+  {
+   "name": "Siemens PAC 2200 Relais",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Siemens",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/siemens-pac-2200.html",
+   "slug": "siemens-pac-2200",
+   "rs485": false
+  },
+  {
+   "name": "Shelly (Plus) 1",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-plus-1.html",
+   "slug": "shelly-plus-1",
+   "rs485": false
+  },
+  {
+   "name": "Shelly (Plus) 1PM",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-plus-1pm.html",
+   "slug": "shelly-plus-1pm",
+   "rs485": false
+  },
+  {
+   "name": "Shelly (Plus) 2PM",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-plus-2pm.html",
+   "slug": "shelly-plus-2pm",
+   "rs485": false
+  },
+  {
+   "name": "Shelly 2.5",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-plus-2pm.html",
+   "slug": "shelly-plus-2pm",
+   "rs485": false
+  },
+  {
+   "name": "Shelly 3EM Schalter",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-3em-schalter.html",
+   "slug": "shelly-3em-schalter",
+   "rs485": false
+  },
+  {
+   "name": "Shelly 4 Pro",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-4-pro.html",
+   "slug": "shelly-4-pro",
+   "rs485": false
+  },
+  {
+   "name": "Shelly EM Schalter",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-em.html",
+   "slug": "shelly-em",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Mini 1",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-plus-1.html",
+   "slug": "shelly-plus-1",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Mini 1PM",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-mini-1pm.html",
+   "slug": "shelly-mini-1pm",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Pro 1 (PM)",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-1pm.html",
+   "slug": "shelly-pro-1pm",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Pro 2 (PM)",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-2pm.html",
+   "slug": "shelly-pro-2pm",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Pro 3",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-3.html",
+   "slug": "shelly-pro-3",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Pro 3EM Switch (Add-On)",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-3em-switch-addon.html",
+   "slug": "shelly-pro-3em-switch-addon",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Pro 4PM",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-4pm.html",
+   "slug": "shelly-pro-4pm",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Pro EM-50",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-em-50.html",
+   "slug": "shelly-pro-em-50",
+   "rs485": false
+  },
+  {
+   "name": "Advantech WISE-4000 Serie",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Advantech",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/advantech-wise-4000.html",
+   "slug": "advantech-wise-4000",
+   "rs485": false
+  },
+  {
+   "name": "Energiemanager-Gateway Schalter",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Energiemanager-Gateway",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/gateway-schalter.html",
+   "slug": "gateway-schalter",
+   "rs485": false
+  },
+  {
+   "name": "Shelly (Plus) 1PM",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-plus-1pm.html",
+   "slug": "shelly-plus-1pm",
+   "rs485": false
+  },
+  {
+   "name": "Shelly (Plus) 2PM",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-plus-2pm.html",
+   "slug": "shelly-plus-2pm",
+   "rs485": false
+  },
+  {
+   "name": "Shelly (Plus) Plug S",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-plug-s.html",
+   "slug": "shelly-plug-s",
+   "rs485": false
+  },
+  {
+   "name": "Shelly (Plus) Plug S Gen3",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-plug-s.html",
+   "slug": "shelly-plug-s",
+   "rs485": false
+  },
+  {
+   "name": "Shelly 2.5",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-plus-2pm.html",
+   "slug": "shelly-plus-2pm",
+   "rs485": false
+  },
+  {
+   "name": "Shelly 3EM",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-3em.html",
+   "slug": "shelly-3em",
+   "rs485": false
+  },
+  {
+   "name": "Shelly 3EM-63",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-3em-63.html",
+   "slug": "shelly-3em-63",
+   "rs485": false
+  },
+  {
+   "name": "Shelly 4 Pro",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-4-pro.html",
+   "slug": "shelly-4-pro",
+   "rs485": false
+  },
+  {
+   "name": "Shelly EM",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-em.html",
+   "slug": "shelly-em",
+   "rs485": false
+  },
+  {
+   "name": "Shelly EM Gen3",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-em.html",
+   "slug": "shelly-em",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Mini 1PM",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-mini-1pm.html",
+   "slug": "shelly-mini-1pm",
+   "rs485": false
+  },
+  {
+   "name": "Shelly PM Mini",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pm-mini.html",
+   "slug": "shelly-pm-mini",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Pro 1PM",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-1pm.html",
+   "slug": "shelly-pro-1pm",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Pro 2PM",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-2pm.html",
+   "slug": "shelly-pro-2pm",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Pro 3EM",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-3em.html",
+   "slug": "shelly-pro-3em",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Pro 4PM",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-4pm.html",
+   "slug": "shelly-pro-4pm",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Pro EM-50",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-em-50.html",
+   "slug": "shelly-pro-em-50",
+   "rs485": false
+  },
+  {
+   "name": "smart-me Cloud",
+   "kategorie": "Energiemessung",
+   "hersteller": "smart-me",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/smart-me-cloud.html",
+   "slug": "smart-me-cloud",
+   "rs485": false
+  },
+  {
+   "name": "smart-me TCP",
+   "kategorie": "Energiemessung",
+   "hersteller": "smart-me",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/smart-me-tcp.html",
+   "slug": "smart-me-tcp",
+   "rs485": false
+  },
+  {
+   "name": "smart-me Plug",
+   "kategorie": "Energiemessung",
+   "hersteller": "smart-me",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/smart-me-plug.html",
+   "slug": "smart-me-plug",
+   "rs485": false
+  },
+  {
+   "name": "myStrom Energy Control Switch",
+   "kategorie": "Energiemessung",
+   "hersteller": "myStrom",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mystrom-energy-control-switch.html",
+   "slug": "mystrom-energy-control-switch",
+   "rs485": false
+  },
+  {
+   "name": "my-PV Power Meter",
+   "kategorie": "Energiemessung",
+   "hersteller": "my-PV",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mypv-power-meter.html",
+   "slug": "mypv-power-meter",
+   "rs485": false
+  },
+  {
+   "name": "Carlo Gavazzi EM24",
+   "kategorie": "Energiemessung",
+   "hersteller": "Carlo Gavazzi",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/carlo-gavazzi-em24-em3xx.html",
+   "slug": "carlo-gavazzi-em24-em3xx",
+   "rs485": false
+  },
+  {
+   "name": "Carlo Gavazzi EM3xx",
+   "kategorie": "Energiemessung",
+   "hersteller": "Carlo Gavazzi",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/carlo-gavazzi-em24-em3xx.html",
+   "slug": "carlo-gavazzi-em24-em3xx",
+   "rs485": true
+  },
+  {
+   "name": "Carlo Gavazzi EM5xx",
+   "kategorie": "Energiemessung",
+   "hersteller": "Carlo Gavazzi",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/carlo-gavazzi-em5xx.html",
+   "slug": "carlo-gavazzi-em5xx",
+   "rs485": true
+  },
+  {
+   "name": "ASKOMA Smart Meter",
+   "kategorie": "Energiemessung",
+   "hersteller": "ASKOMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/askoma-smart-meter-rtu.html",
+   "slug": "askoma-smart-meter-rtu",
+   "rs485": true
+  },
+  {
+   "name": "ASKOMA Smart Meter II",
+   "kategorie": "Energiemessung",
+   "hersteller": "ASKOMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/askoma-smart-meter-rtu.html",
+   "slug": "askoma-smart-meter-rtu",
+   "rs485": true
+  },
+  {
+   "name": "ASKOMA Smart Meter III",
+   "kategorie": "Energiemessung",
+   "hersteller": "ASKOMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/askoma-smart-meter-rtu.html",
+   "slug": "askoma-smart-meter-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Fronius Smart Meter",
+   "kategorie": "Energiemessung",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fronius-smart-meter.html",
+   "slug": "fronius-smart-meter",
+   "rs485": false
+  },
+  {
+   "name": "EMU M-Bus Center",
+   "kategorie": "Energiemessung",
+   "hersteller": "EMU",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/emu-m-center.html",
+   "slug": "emu-m-center",
+   "rs485": false
+  },
+  {
+   "name": "EMU PROFESSIONAL I/II",
+   "kategorie": "Energiemessung",
+   "hersteller": "EMU",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/emu-professional-2.html",
+   "slug": "emu-professional-2",
+   "rs485": true
+  },
+  {
+   "name": "Socomec Countis E27/E47",
+   "kategorie": "Energiemessung",
+   "hersteller": "Socomec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/socomec-countis.html",
+   "slug": "socomec-countis",
+   "rs485": false
+  },
+  {
+   "name": "E3/DC Energiemessung",
+   "kategorie": "Energiemessung",
+   "hersteller": "E3/DC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/e3dc.html",
+   "slug": "e3dc",
+   "rs485": false
+  },
+  {
+   "name": "Siemens 7KM",
+   "kategorie": "Energiemessung",
+   "hersteller": "Siemens",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/siemens-7km.html",
+   "slug": "siemens-7km",
+   "rs485": true
+  },
+  {
+   "name": "Siemens 7KT1666 (80A)",
+   "kategorie": "Energiemessung",
+   "hersteller": "Siemens",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/siemens-7kt-pac1600.html",
+   "slug": "siemens-7kt-pac1600",
+   "rs485": true
+  },
+  {
+   "name": "Siemens 7KT1662 (5A)",
+   "kategorie": "Energiemessung",
+   "hersteller": "Siemens",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/siemens-7kt-pac1600.html",
+   "slug": "siemens-7kt-pac1600",
+   "rs485": true
+  },
+  {
+   "name": "ABB EQmatic",
+   "kategorie": "Energiemessung",
+   "hersteller": "ABB",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/abb-eqmatic.html",
+   "slug": "abb-eqmatic",
+   "rs485": false
+  },
+  {
+   "name": "B-control EM300, EM420 Energiemessung",
+   "kategorie": "Energiemessung",
+   "hersteller": "B-control",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/b-control-em300.html",
+   "slug": "b-control-em300",
+   "rs485": false
+  },
+  {
+   "name": "hbTec",
+   "kategorie": "Energiemessung",
+   "hersteller": "hbTec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/hbtec-zaehler.html",
+   "slug": "hbtec-zaehler",
+   "rs485": false
+  },
+  {
+   "name": "Schneider Electric PowerTag-Reihe über Panel Server",
+   "kategorie": "Energiemessung",
+   "hersteller": "Schneider Electric",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/schneider-powertag.html",
+   "slug": "schneider-powertag",
+   "rs485": false
+  },
+  {
+   "name": "Schneider Electric iEM3000-Reihe über Panel Server",
+   "kategorie": "Energiemessung",
+   "hersteller": "Schneider Electric",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/schneider-iem3000-panel-server.html",
+   "slug": "schneider-iem3000-panel-server",
+   "rs485": false
+  },
+  {
+   "name": "Schneider Electric iEM3000-Reihe",
+   "kategorie": "Energiemessung",
+   "hersteller": "Schneider Electric",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/schneider-iem3000-rtu.html",
+   "slug": "schneider-iem3000-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Solar-Log Base",
+   "kategorie": "Energiemessung",
+   "hersteller": "Solar-Log",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solar-log-base.html",
+   "slug": "solar-log-base",
+   "rs485": false
+  },
+  {
+   "name": "Solar-Log PRO380",
+   "kategorie": "Energiemessung",
+   "hersteller": "Solar-Log",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solar-log-pro380.html",
+   "slug": "solar-log-pro380",
+   "rs485": true
+  },
+  {
+   "name": "K'ELECTRIC KE-P-80",
+   "kategorie": "Energiemessung",
+   "hersteller": "K'ELECTRIC",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/kelectric-ke-p-80.html",
+   "slug": "kelectric-ke-p-80",
+   "rs485": true
+  },
+  {
+   "name": "Optec ECS M3PRO",
+   "kategorie": "Energiemessung",
+   "hersteller": "Optec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/optec-m3pro-ip.html",
+   "slug": "optec-m3pro-ip",
+   "rs485": true
+  },
+  {
+   "name": "SMA EnergyMeter-20",
+   "kategorie": "Energiemessung",
+   "hersteller": "SMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sma-energy-meter-20.html",
+   "slug": "sma-energy-meter-20",
+   "rs485": false
+  },
+  {
+   "name": "Phoenix Contact Energy Meter EEM-EM3XX",
+   "kategorie": "Energiemessung",
+   "hersteller": "Phoenix Contact",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/phoenix-contact-eem-em3xx.html",
+   "slug": "phoenix-contact-eem-em3xx",
+   "rs485": true
+  },
+  {
+   "name": "Phoenix Contact Energy Meter EEM-MA/MB",
+   "kategorie": "Energiemessung",
+   "hersteller": "Phoenix Contact",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/phoenix-contact-eem-ma-mb.html",
+   "slug": "phoenix-contact-eem-ma-mb",
+   "rs485": false
+  },
+  {
+   "name": "Phoenix Contact EEM-EM357-EE",
+   "kategorie": "Energiemessung",
+   "hersteller": "Phoenix Contact",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/phoenix-eem-em357.html",
+   "slug": "phoenix-eem-em357",
+   "rs485": true
+  },
+  {
+   "name": "UPM Algodue UPM 209",
+   "kategorie": "Energiemessung",
+   "hersteller": "UPM",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/algodue-upm-209.html",
+   "slug": "algodue-upm-209",
+   "rs485": true
+  },
+  {
+   "name": "my-PV Power Meter Wifi",
+   "kategorie": "Energiemessung",
+   "hersteller": "my-PV",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mypv-power-meter.html",
+   "slug": "mypv-power-meter",
+   "rs485": false
+  },
+  {
+   "name": "MUC.EASY",
+   "kategorie": "Energiemessung",
+   "hersteller": "MUC.EASY",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solvimus-muc-easyplus.html",
+   "slug": "solvimus-muc-easyplus",
+   "rs485": false
+  },
+  {
+   "name": "DZG MDVH 4006",
+   "kategorie": "Energiemessung",
+   "hersteller": "DZG",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/dzg-dvh-mdvh.html",
+   "slug": "dzg-dvh-mdvh",
+   "rs485": true
+  },
+  {
+   "name": "DZG DVH 4013",
+   "kategorie": "Energiemessung",
+   "hersteller": "DZG",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/dzg-dvh-mdvh.html",
+   "slug": "dzg-dvh-mdvh",
+   "rs485": true
+  },
+  {
+   "name": "Tasmota flashed",
+   "kategorie": "Energiemessung",
+   "hersteller": "Tasmota",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/tasmota.html",
+   "slug": "tasmota",
+   "rs485": false
+  },
+  {
+   "name": "Janitza UMG 96RM-E/PN",
+   "kategorie": "Energiemessung",
+   "hersteller": "Janitza",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/janitza-umg-96rm.html",
+   "slug": "janitza-umg-96rm",
+   "rs485": false
+  },
+  {
+   "name": "Janitza UMG 512 PRO, 604",
+   "kategorie": "Energiemessung",
+   "hersteller": "Janitza",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/janitza-umg-512-604.html",
+   "slug": "janitza-umg-512-604",
+   "rs485": false
+  },
+  {
+   "name": "Climkit",
+   "kategorie": "Energiemessung",
+   "hersteller": "Climkit",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/climkit.html",
+   "slug": "climkit",
+   "rs485": false
+  },
+  {
+   "name": "Eastron SDM 630",
+   "kategorie": "Energiemessung",
+   "hersteller": "Eastron",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/eastron-sdm-rtu.html",
+   "slug": "eastron-sdm-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Controlin SKD-103-ME",
+   "kategorie": "Energiemessung",
+   "hersteller": "Controlin",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/controlin-skd-103-me.html",
+   "slug": "controlin-skd-103-me",
+   "rs485": false
+  },
+  {
+   "name": "Controlin SKD-103-M/LM",
+   "kategorie": "Energiemessung",
+   "hersteller": "Controlin",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/controlin-skd-rtu.html",
+   "slug": "controlin-skd-rtu",
+   "rs485": true
+  },
+  {
+   "name": "KOSTAL KEM Serie",
+   "kategorie": "Energiemessung",
+   "hersteller": "KOSTAL",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/kostal-kem-rtu.html",
+   "slug": "kostal-kem-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Eastron SDM 72D",
+   "kategorie": "Energiemessung",
+   "hersteller": "Eastron",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/eastron-sdm-rtu.html",
+   "slug": "eastron-sdm-rtu",
+   "rs485": true
+  },
+  {
+   "name": "ABB B/D-Series",
+   "kategorie": "Energiemessung",
+   "hersteller": "ABB",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/abb-b-series-rtu.html",
+   "slug": "abb-b-series-rtu",
+   "rs485": true
+  },
+  {
+   "name": "CHINT DTSU666",
+   "kategorie": "Energiemessung",
+   "hersteller": "CHINT",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/chint-dtsu666-rtu.html",
+   "slug": "chint-dtsu666-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Supercal 5",
+   "kategorie": "Energiemessung",
+   "hersteller": "Supercal",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/supercal-5.html",
+   "slug": "supercal-5",
+   "rs485": true
+  },
+  {
+   "name": "WAGO MID & METAS",
+   "kategorie": "Energiemessung",
+   "hersteller": "WAGO",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/wago-mid-metas.html",
+   "slug": "wago-mid-metas",
+   "rs485": true
+  },
+  {
+   "name": "Bridge Smart Meter",
+   "kategorie": "Energiemessung",
+   "hersteller": "Bridge",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/bridge-smart-meter.html",
+   "slug": "bridge-smart-meter",
+   "rs485": false
+  },
+  {
+   "name": "whatwatt Go",
+   "kategorie": "Energiemessung",
+   "hersteller": "whatwatt",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/whatwatt-go.html",
+   "slug": "whatwatt-go",
+   "rs485": false
+  },
+  {
+   "name": "whatwatt Go (Cloud)",
+   "kategorie": "Energiemessung",
+   "hersteller": "whatwatt",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/whatwatt-go-cloud.html",
+   "slug": "whatwatt-go-cloud",
+   "rs485": false
+  },
+  {
+   "name": "SMARTFOX Energy Meter 3ph",
+   "kategorie": "Energiemessung",
+   "hersteller": "SMARTFOX",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/smartfox-energy-meter-rtu.html",
+   "slug": "smartfox-energy-meter-rtu",
+   "rs485": true
+  },
+  {
+   "name": "TQ-Systems EM420/SU100/MU100, B-control EM 300",
+   "kategorie": "Energiemessung",
+   "hersteller": "TQ-Systems",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/tq-systems-em420.html",
+   "slug": "tq-systems-em420",
+   "rs485": false
+  },
+  {
+   "name": "Home Connect Trockner",
+   "kategorie": "Haushaltsgeräte",
+   "hersteller": "Home Connect",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/home-connect-haushaltsgeraete.html",
+   "slug": "home-connect-haushaltsgeraete",
+   "rs485": false
+  },
+  {
+   "name": "Home Connect Waschmaschine",
+   "kategorie": "Haushaltsgeräte",
+   "hersteller": "Home Connect",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/home-connect-haushaltsgeraete.html",
+   "slug": "home-connect-haushaltsgeraete",
+   "rs485": false
+  },
+  {
+   "name": "Home Connect Geschirrspülmaschine",
+   "kategorie": "Haushaltsgeräte",
+   "hersteller": "Home Connect",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/home-connect-haushaltsgeraete.html",
+   "slug": "home-connect-haushaltsgeraete",
+   "rs485": false
+  },
+  {
+   "name": "Miele Trockner",
+   "kategorie": "Haushaltsgeräte",
+   "hersteller": "Miele",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/miele-haushaltsgeraete.html",
+   "slug": "miele-haushaltsgeraete",
+   "rs485": false
+  },
+  {
+   "name": "Miele Waschmaschine",
+   "kategorie": "Haushaltsgeräte",
+   "hersteller": "Miele",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/miele-haushaltsgeraete.html",
+   "slug": "miele-haushaltsgeraete",
+   "rs485": false
+  },
+  {
+   "name": "Miele Geschirrspülmaschine",
+   "kategorie": "Haushaltsgeräte",
+   "hersteller": "Miele",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/miele-haushaltsgeraete.html",
+   "slug": "miele-haushaltsgeraete",
+   "rs485": false
+  },
+  {
+   "name": "GUDE 2302",
+   "kategorie": "Input Geräte",
+   "hersteller": "GUDE",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/gude-2302.html",
+   "slug": "gude-2302",
+   "rs485": false
+  },
+  {
+   "name": "Siemens PAC 2200 Input",
+   "kategorie": "Input Geräte",
+   "hersteller": "Siemens",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/siemens-pac-2200.html",
+   "slug": "siemens-pac-2200",
+   "rs485": false
+  },
+  {
+   "name": "smart-me Input",
+   "kategorie": "Input Geräte",
+   "hersteller": "smart-me",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/smart-me-eingang.html",
+   "slug": "smart-me-eingang",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Pro 4PM",
+   "kategorie": "Input Geräte",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-4pm.html",
+   "slug": "shelly-pro-4pm",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Pro 2(PM)",
+   "kategorie": "Input Geräte",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-2pm.html",
+   "slug": "shelly-pro-2pm",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Pro 3",
+   "kategorie": "Input Geräte",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-3.html",
+   "slug": "shelly-pro-3",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Pro 1(PM)",
+   "kategorie": "Input Geräte",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-1pm.html",
+   "slug": "shelly-pro-1pm",
+   "rs485": false
+  },
+  {
+   "name": "Advantech WISE-4000 Serie",
+   "kategorie": "Input Geräte",
+   "hersteller": "Advantech",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/advantech-wise-4000.html",
+   "slug": "advantech-wise-4000",
+   "rs485": false
+  },
+  {
+   "name": "Janitza UMG 604",
+   "kategorie": "Input Geräte",
+   "hersteller": "Janitza",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/janitza-umg-512-604.html",
+   "slug": "janitza-umg-512-604",
+   "rs485": false
+  },
+  {
+   "name": "Energiemanager-Gateway Eingang",
+   "kategorie": "Input Geräte",
+   "hersteller": "Energiemanager-Gateway",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/gateway-eingang.html",
+   "slug": "gateway-eingang",
+   "rs485": false
+  },
+  {
+   "name": "Feller Wiser by Feller Raumtemperatursensor",
+   "kategorie": "Externe Plattform",
+   "hersteller": "Feller Wiser",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/wiser-by-feller.html",
+   "slug": "wiser-by-feller",
+   "rs485": false
+  },
+  {
+   "name": "Dingz Ampelanzeige Überschuss",
+   "kategorie": "Externe Anzeigen",
+   "hersteller": "Dingz",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/dingz.html",
+   "slug": "dingz",
+   "rs485": false
+  },
+  {
+   "name": "Shelly (Plus) 1 (PM) + Add-on",
+   "kategorie": "Temperaturmessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-temperatur.html",
+   "slug": "shelly-temperatur",
+   "rs485": false
+  },
+  {
+   "name": "Shelly 1 (Gen3) + Add-on",
+   "kategorie": "Temperaturmessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-temperatur.html",
+   "slug": "shelly-temperatur",
+   "rs485": false
+  },
+  {
+   "name": "GUDE Relais Box",
+   "kategorie": "Temperaturmessung",
+   "hersteller": "GUDE",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/gude-temperatur.html",
+   "slug": "gude-temperatur",
+   "rs485": false
+  },
+  {
+   "name": "Rutenbeck Temperatursensor",
+   "kategorie": "Temperaturmessung",
+   "hersteller": "Rutenbeck",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/rutenbeck-tcr-ip-4.html",
+   "slug": "rutenbeck-tcr-ip-4",
+   "rs485": false
+  },
+  {
+   "name": "Audi",
+   "kategorie": "Elektroauto",
+   "hersteller": "Audi",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elektroauto-audi.html",
+   "slug": "elektroauto-audi",
+   "rs485": false
+  },
+  {
+   "name": "Chisage ESS Mars G2",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Chisage",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/chisage-mars-g2.html",
+   "slug": "chisage-mars-g2",
+   "rs485": true
+  },
+  {
+   "name": "Chisage ESS Mars G2",
+   "kategorie": "Smart Meter",
+   "hersteller": "Chisage",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/chisage-mars-g2.html",
+   "slug": "chisage-mars-g2",
+   "rs485": true
+  },
+  {
+   "name": "Marstek Energycube Venus E 2.0",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Marstek",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/marstek-venus-e.html",
+   "slug": "marstek-venus-e",
+   "rs485": false
+  },
+  {
+   "name": "Chisage ESS Mars G2",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Chisage",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/chisage-mars-g2.html",
+   "slug": "chisage-mars-g2",
+   "rs485": true
+  },
+  {
+   "name": "BMW",
+   "kategorie": "Elektroauto",
+   "hersteller": "BMW",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/bmw-mini.html",
+   "slug": "bmw-mini",
+   "rs485": false
+  },
+  {
+   "name": "Citroën",
+   "kategorie": "Elektroauto",
+   "hersteller": "Citroën",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elektroauto-citroen.html",
+   "slug": "elektroauto-citroen",
+   "rs485": false
+  },
+  {
+   "name": "Cupra",
+   "kategorie": "Elektroauto",
+   "hersteller": "Cupra",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elektroauto-cupra.html",
+   "slug": "elektroauto-cupra",
+   "rs485": false
+  },
+  {
+   "name": "Dacia",
+   "kategorie": "Elektroauto",
+   "hersteller": "Dacia",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elektroauto-dacia.html",
+   "slug": "elektroauto-dacia",
+   "rs485": false
+  },
+  {
+   "name": "Fiat",
+   "kategorie": "Elektroauto",
+   "hersteller": "Fiat",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elektroauto-fiat.html",
+   "slug": "elektroauto-fiat",
+   "rs485": false
+  },
+  {
+   "name": "Hyundai",
+   "kategorie": "Elektroauto",
+   "hersteller": "Hyundai",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elektroauto-hyundai.html",
+   "slug": "elektroauto-hyundai",
+   "rs485": false
+  },
+  {
+   "name": "KIA",
+   "kategorie": "Elektroauto",
+   "hersteller": "KIA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elektroauto-kia.html",
+   "slug": "elektroauto-kia",
+   "rs485": false
+  },
+  {
+   "name": "Mercedes",
+   "kategorie": "Elektroauto",
+   "hersteller": "Mercedes",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elektroauto-mercedes.html",
+   "slug": "elektroauto-mercedes",
+   "rs485": false
+  },
+  {
+   "name": "MINI",
+   "kategorie": "Elektroauto",
+   "hersteller": "MINI",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/bmw-mini.html",
+   "slug": "bmw-mini",
+   "rs485": false
+  },
+  {
+   "name": "Opel",
+   "kategorie": "Elektroauto",
+   "hersteller": "Opel",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elektroauto-opel.html",
+   "slug": "elektroauto-opel",
+   "rs485": false
+  },
+  {
+   "name": "Polestar",
+   "kategorie": "Elektroauto",
+   "hersteller": "Polestar",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elektroauto-polestar.html",
+   "slug": "elektroauto-polestar",
+   "rs485": false
+  },
+  {
+   "name": "Renault",
+   "kategorie": "Elektroauto",
+   "hersteller": "Renault",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elektroauto-renault.html",
+   "slug": "elektroauto-renault",
+   "rs485": false
+  },
+  {
+   "name": "Seat",
+   "kategorie": "Elektroauto",
+   "hersteller": "Seat",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elektroauto-seat.html",
+   "slug": "elektroauto-seat",
+   "rs485": false
+  },
+  {
+   "name": "Škoda",
+   "kategorie": "Elektroauto",
+   "hersteller": "Škoda",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elektroauto-skoda.html",
+   "slug": "elektroauto-skoda",
+   "rs485": false
+  },
+  {
+   "name": "Tesla",
+   "kategorie": "Elektroauto",
+   "hersteller": "Tesla",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elektroauto-tesla.html",
+   "slug": "elektroauto-tesla",
+   "rs485": false
+  },
+  {
+   "name": "Volvo",
+   "kategorie": "Elektroauto",
+   "hersteller": "Volvo",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elektroauto-volvo.html",
+   "slug": "elektroauto-volvo",
+   "rs485": false
+  },
+  {
+   "name": "Volkswagen (VW)",
+   "kategorie": "Elektroauto",
+   "hersteller": "Volkswagen (VW)",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elektroauto-volkswagen.html",
+   "slug": "elektroauto-volkswagen",
+   "rs485": false
+  },
+  {
+   "name": "SMA Core 2",
+   "kategorie": "Wechselrichter",
+   "hersteller": "SMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sma-core-2.html",
+   "slug": "sma-core-2",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Weidmüller EM122",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Weidmüller",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/weidmueller-em122.html",
+   "slug": "weidmueller-em122",
+   "rs485": true
+  },
+  {
+   "name": "Weidmüller EM122",
+   "kategorie": "Smart Meter",
+   "hersteller": "Weidmüller",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/weidmueller-em122.html",
+   "slug": "weidmueller-em122",
+   "rs485": true
+  },
+  {
+   "name": "Mennekes AMTRON 4Business",
+   "kategorie": "Wallbox",
+   "hersteller": "Mennekes",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mennekes-amtron.html",
+   "slug": "mennekes-amtron",
+   "rs485": false
+  },
+  {
+   "name": "Hardy Barth cPµ2, cPH2 & cPP2 (Phasenumschaltung)",
+   "kategorie": "Wallbox",
+   "hersteller": "Hardy Barth",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/hardy-barth.html",
+   "slug": "hardy-barth",
+   "rs485": false
+  },
+  {
+   "name": "Solplanet EV Apollo",
+   "kategorie": "Wallbox",
+   "hersteller": "Solplanet",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solplanet-ev-apollo.html",
+   "slug": "solplanet-ev-apollo",
+   "rs485": false
+  },
+  {
+   "name": "Vaiotech Kiwi Warmer",
+   "kategorie": "Smart Plug",
+   "hersteller": "Vaiotech",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/kiwi-warmer.html",
+   "slug": "kiwi-warmer",
+   "rs485": false
+  },
+  {
+   "name": "SMA Sunny Island X SI30-20 und SI50-20",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "SMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sma-sunny-island-x.html",
+   "slug": "sma-sunny-island-x",
+   "rs485": false
+  },
+  {
+   "name": "Weidmüller EM122",
+   "kategorie": "Energiemessung",
+   "hersteller": "Weidmüller",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/weidmueller-em122.html",
+   "slug": "weidmueller-em122",
+   "rs485": true
+  },
+  {
+   "name": "Kiwi Warmer",
+   "kategorie": "Temperaturmessung",
+   "hersteller": "Kiwi",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/kiwi-warmer.html",
+   "slug": "kiwi-warmer",
+   "rs485": false
+  },
+  {
+   "name": "VOOL",
+   "kategorie": "Wallbox",
+   "hersteller": "VOOL",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/vool.html",
+   "slug": "vool",
+   "rs485": false
+  },
+  {
+   "name": "DEFA Power",
+   "kategorie": "Wallbox",
+   "hersteller": "DEFA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/defa-power.html",
+   "slug": "defa-power",
+   "rs485": false
+  },
+  {
+   "name": "SMA Sunny Tripower STP",
+   "kategorie": "Wechselrichter",
+   "hersteller": "SMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sma-sunny-tripower.html",
+   "slug": "sma-sunny-tripower",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Solar-Log Direktvermarktung",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Solar-Log",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solar-log-direktvermarktung.html",
+   "slug": "solar-log-direktvermarktung",
+   "rs485": false
+  },
+  {
+   "name": "whatwatt Go",
+   "kategorie": "Wechselrichter",
+   "hersteller": "whatwatt",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/whatwatt-go.html",
+   "slug": "whatwatt-go",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Shelly Pro 1PM",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pro-1pm.html",
+   "slug": "shelly-pro-1pm",
+   "rs485": false
+  },
+  {
+   "name": "innov.energy Salidomo",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "innov.energy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/innovenergy-salidomo.html",
+   "slug": "innovenergy-salidomo",
+   "rs485": false
+  },
+  {
+   "name": "sonnenBatterie eco 7.0",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "sonnenBatterie",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sonnenbatterie.html",
+   "slug": "sonnenbatterie",
+   "rs485": false
+  },
+  {
+   "name": "Elecq Home",
+   "kategorie": "Wallbox",
+   "hersteller": "Elecq",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elecq.html",
+   "slug": "elecq",
+   "rs485": false
+  },
+  {
+   "name": "inesco energy sodistore home & pro",
+   "kategorie": "Wechselrichter",
+   "hersteller": "inesco energy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/inesco-sodistore.html",
+   "slug": "inesco-sodistore",
+   "rs485": false
+  },
+  {
+   "name": "Bluetti EP2000",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Bluetti",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/bluetti-ep2000.html",
+   "slug": "bluetti-ep2000",
+   "rs485": false
+  },
+  {
+   "name": "inesco energy sodistore home & pro",
+   "kategorie": "Smart Meter",
+   "hersteller": "inesco energy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/inesco-sodistore.html",
+   "slug": "inesco-sodistore",
+   "rs485": false
+  },
+  {
+   "name": "Bluetti EP2000",
+   "kategorie": "Smart Meter",
+   "hersteller": "Bluetti",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/bluetti-ep2000.html",
+   "slug": "bluetti-ep2000",
+   "rs485": false
+  },
+  {
+   "name": "inesco energy sodistore home & pro",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "inesco energy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/inesco-sodistore.html",
+   "slug": "inesco-sodistore",
+   "rs485": false
+  },
+  {
+   "name": "Bluetti EP2000",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Bluetti",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/bluetti-ep2000.html",
+   "slug": "bluetti-ep2000",
+   "rs485": false
+  },
+  {
+   "name": "Marstek Energycube Venus E 3.0",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Marstek",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/marstek-venus-e.html",
+   "slug": "marstek-venus-e",
+   "rs485": false
+  },
+  {
+   "name": "Xolta HEIM & BAT Series",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Xolta",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/xolta.html",
+   "slug": "xolta",
+   "rs485": false
+  },
+  {
+   "name": "Acrel DTSD1352-4S",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Acrel",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/acrel-dtsd1352.html",
+   "slug": "acrel-dtsd1352",
+   "rs485": true
+  },
+  {
+   "name": "Acrel DTSD1352-4S",
+   "kategorie": "Energiemessung",
+   "hersteller": "Acrel",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/acrel-dtsd1352.html",
+   "slug": "acrel-dtsd1352",
+   "rs485": true
+  },
+  {
+   "name": "Peugeot",
+   "kategorie": "Elektroauto",
+   "hersteller": "Peugeot",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elektroauto-peugeot.html",
+   "slug": "elektroauto-peugeot",
+   "rs485": false
+  },
+  {
+   "name": "go-e Charger Core & Pro",
+   "kategorie": "Wallbox",
+   "hersteller": "go-e",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/go-e-charger.html",
+   "slug": "go-e-charger",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Fronius Smart Meter IP",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fronius-smart-meter-ip.html",
+   "slug": "fronius-smart-meter-ip",
+   "rs485": false
+  },
+  {
+   "name": "Fronius Smart Meter IP",
+   "kategorie": "Smart Meter",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fronius-smart-meter-ip.html",
+   "slug": "fronius-smart-meter-ip",
+   "rs485": false
+  },
+  {
+   "name": "SolaX Power X1 & X3 Hybrid G4 Pro",
+   "kategorie": "Smart Meter",
+   "hersteller": "SolaX",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solax-hybrid.html",
+   "slug": "solax-hybrid",
+   "rs485": false
+  },
+  {
+   "name": "SolaX Power X1 & X3 Hybrid G4 Pro",
+   "kategorie": "Wechselrichter",
+   "hersteller": "SolaX",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solax-hybrid.html",
+   "slug": "solax-hybrid",
+   "rs485": false
+  },
+  {
+   "name": "Tesla Powerwall 3",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Tesla",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/tesla-powerwall-3.html",
+   "slug": "tesla-powerwall-3",
+   "rs485": false
+  },
+  {
+   "name": "Tesla Powerwall 3",
+   "kategorie": "Smart Meter",
+   "hersteller": "Tesla",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/tesla-powerwall-3.html",
+   "slug": "tesla-powerwall-3",
+   "rs485": false
+  },
+  {
+   "name": "Acrel DTSD1352-4S",
+   "kategorie": "Smart Meter",
+   "hersteller": "Acrel",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/acrel-dtsd1352.html",
+   "slug": "acrel-dtsd1352",
+   "rs485": true
+  },
+  {
+   "name": "EV Buddy 3",
+   "kategorie": "Wallbox",
+   "hersteller": "EV Buddy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ev-buddy-3.html",
+   "slug": "ev-buddy-3",
+   "rs485": false
+  },
+  {
+   "name": "BYD KOSTAL PLENTICORE BI/G3/plus",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "BYD",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/kostal-plenticore.html",
+   "slug": "kostal-plenticore",
+   "rs485": false
+  },
+  {
+   "name": "Tesla Powerwall 2",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Tesla",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/tesla-powerwall-2.html",
+   "slug": "tesla-powerwall-2",
+   "rs485": false
+  },
+  {
+   "name": "Tesla Powerwall 3",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Tesla",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/tesla-powerwall-3.html",
+   "slug": "tesla-powerwall-3",
+   "rs485": false
+  },
+  {
+   "name": "SolaX Power X1 & X3 Hybrid G4 Pro",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "SolaX",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solax-hybrid.html",
+   "slug": "solax-hybrid",
+   "rs485": false
+  },
+  {
+   "name": "Fronius Smart Meter IP",
+   "kategorie": "Energiemessung",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fronius-smart-meter-ip.html",
+   "slug": "fronius-smart-meter-ip",
+   "rs485": false
+  },
+  {
+   "name": "Mennekes AMTRON 4You 310",
+   "kategorie": "Wallbox",
+   "hersteller": "Mennekes",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mennekes-rtu.html",
+   "slug": "mennekes-rtu",
+   "rs485": true
+  },
+  {
+   "name": "EV Buddy e4charge 2",
+   "kategorie": "Wallbox",
+   "hersteller": "EV Buddy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ev-buddy-e4charge-2.html",
+   "slug": "ev-buddy-e4charge-2",
+   "rs485": false
+  },
+  {
+   "name": "Elecq Biz",
+   "kategorie": "Wallbox",
+   "hersteller": "Elecq",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elecq.html",
+   "slug": "elecq",
+   "rs485": false
+  },
+  {
+   "name": "Batteriemessung Eastron SDM 630",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Eastron",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/eastron-sdm-rtu.html",
+   "slug": "eastron-sdm-rtu",
+   "rs485": true
+  },
+  {
+   "name": "Batteriemessung Controlin SKD-103-ME",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Controlin",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/controlin-skd-103-me.html",
+   "slug": "controlin-skd-103-me",
+   "rs485": false
+  },
+  {
+   "name": "Batteriemessung Controlin SKD-103-M/LM",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Controlin",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/controlin-skd-rtu.html",
+   "slug": "controlin-skd-rtu",
+   "rs485": true
+  },
+  {
+   "name": "ChargeLine Home & Business",
+   "kategorie": "Wallbox",
+   "hersteller": "ChargeLine",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/chargeline.html",
+   "slug": "chargeline",
+   "rs485": false
+  },
+  {
+   "name": "Sigenergy SigenStack",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Sigenergy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sigenergy.html",
+   "slug": "sigenergy",
+   "rs485": false
+  },
+  {
+   "name": "SAX Power Home",
+   "kategorie": "Wechselrichter",
+   "hersteller": "SAX",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sax-power-home.html",
+   "slug": "sax-power-home",
+   "rs485": false
+  },
+  {
+   "name": "Sigenergy SigenStack",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Sigenergy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sigenergy.html",
+   "slug": "sigenergy",
+   "rs485": false
+  },
+  {
+   "name": "SMA Sunny Boy Storage",
+   "kategorie": "Smart Meter",
+   "hersteller": "SMA",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sma-sunny-boy-storage.html",
+   "slug": "sma-sunny-boy-storage",
+   "rs485": false
+  },
+  {
+   "name": "Sigenergy SigenStack",
+   "kategorie": "Smart Meter",
+   "hersteller": "Sigenergy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sigenergy.html",
+   "slug": "sigenergy",
+   "rs485": false
+  },
+  {
+   "name": "Schneider Electric Charge/Charge Pro (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "Schneider Electric",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "hesotec electrify eSat r10/r20 Base (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "hesotec electrify",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "hesotec electrify eBox sr10/wr30 (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "hesotec electrify",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "Eaton Green Motion Building (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "Eaton",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "go-e Charger Gemini flex 2.0 (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "go-e",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "SolarEdge ONE EV Charger (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "SolarEdge",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "NexBlue Edge (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "NexBlue",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "POWERJames Wallbox Charge S (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "POWERJames",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "ABL eMH2, eMH3 Twin Controller+, eM4 (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "ABL",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "Fronius Wattpilot Flex (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "EVBox Business Line (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "EVBox",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "Mennekes AMTRON Professional (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "Mennekes",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "Volkswagen ID. Charger Connect 2, Pro 2",
+   "kategorie": "Wallbox",
+   "hersteller": "Volkswagen",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/elli-id-charger.html",
+   "slug": "elli-id-charger",
+   "rs485": false
+  },
+  {
+   "name": "Sunwoda Oasis Power OSP",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Sunwoda",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sunwoda-oasis.html",
+   "slug": "sunwoda-oasis",
+   "rs485": false
+  },
+  {
+   "name": "Sunwoda Oasis A200 All-in-One",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Sunwoda",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sunwoda-oasis.html",
+   "slug": "sunwoda-oasis",
+   "rs485": false
+  },
+  {
+   "name": "Miele Waschtrockner",
+   "kategorie": "Haushaltsgeräte",
+   "hersteller": "Miele",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/miele-haushaltsgeraete.html",
+   "slug": "miele-haushaltsgeraete",
+   "rs485": false
+  },
+  {
+   "name": "ABB Terra AC (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "ABB",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "Charge Amps Luna (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "Charge Amps",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "Teltonika TeltoCharge Energy EV2 (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "Teltonika",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "Compleo Solo (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "Compleo",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "Autel MaxiCharger AC (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "Autel",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "GARO Optec EntityPro (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "GARO",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "Sungrow Wallbox AC011E-01 (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "Sungrow",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "Spelsberg Wallbox Smart Pro (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "Spelsberg",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "Enelion Lumina (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "Enelion",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "RAEDIAN NEO & NEX (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "RAEDIAN",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "Wallbox Charger (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "Wallbox",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/wallbox-pulsar-ocpp.html",
+   "slug": "wallbox-pulsar-ocpp",
+   "rs485": false
+  },
+  {
+   "name": "Eigenbau LED Matrix Display DIY",
+   "kategorie": "Externe Anzeigen",
+   "hersteller": "Eigenbau",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/led-matrix-diy.html",
+   "slug": "led-matrix-diy",
+   "rs485": false
+  },
+  {
+   "name": "Inklay ePaper Display",
+   "kategorie": "Externe Anzeigen",
+   "hersteller": "Inklay",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/inklay-epaper.html",
+   "slug": "inklay-epaper",
+   "rs485": false
+  },
+  {
+   "name": "LaMetric Smart-Display",
+   "kategorie": "Externe Anzeigen",
+   "hersteller": "LaMetric",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/lametric-time.html",
+   "slug": "lametric-time",
+   "rs485": false
+  },
+  {
+   "name": "myStrom Wifi Button",
+   "kategorie": "Externe Anzeigen",
+   "hersteller": "myStrom",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/mystrom-wifi-button.html",
+   "slug": "mystrom-wifi-button",
+   "rs485": false
+  },
+  {
+   "name": "Solar Lens App",
+   "kategorie": "Externe Anzeigen",
+   "hersteller": "Solar Lens",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solar-lens-app.html",
+   "slug": "solar-lens-app",
+   "rs485": false
+  },
+  {
+   "name": "SOLAR STATION Display",
+   "kategorie": "Externe Anzeigen",
+   "hersteller": "SOLAR STATION",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solar-station-display.html",
+   "slug": "solar-station-display",
+   "rs485": false
+  },
+  {
+   "name": "Solarfox Display",
+   "kategorie": "Externe Anzeigen",
+   "hersteller": "Solarfox",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solarfox-display.html",
+   "slug": "solarfox-display",
+   "rs485": false
+  },
+  {
+   "name": "TIDBYT retro-style display",
+   "kategorie": "Externe Anzeigen",
+   "hersteller": "TIDBYT",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/tidbyt-display.html",
+   "slug": "tidbyt-display",
+   "rs485": false
+  },
+  {
+   "name": "Fronius Wattpilot Go, Home (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "NexBlue Edge 2, Edge Max, Delta & Delta Max",
+   "kategorie": "Wallbox",
+   "hersteller": "NexBlue",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/nexblue.html",
+   "slug": "nexblue",
+   "rs485": false
+  },
+  {
+   "name": "Compleo Solo Compact",
+   "kategorie": "Wallbox",
+   "hersteller": "Compleo",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/compleo-solo-compact.html",
+   "slug": "compleo-solo-compact",
+   "rs485": false
+  },
+  {
+   "name": "Sunwoda Oasis L261 All-in-One",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Sunwoda",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sunwoda-oasis.html",
+   "slug": "sunwoda-oasis",
+   "rs485": false
+  },
+  {
+   "name": "GoodWe ESA All-in-one",
+   "kategorie": "Wechselrichter",
+   "hersteller": "GoodWe",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/goodwe-esa.html",
+   "slug": "goodwe-esa",
+   "rs485": false
+  },
+  {
+   "name": "Sofar HYD 29.9-60K-T1",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Sofar",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sofar-hyd-40-60k.html",
+   "slug": "sofar-hyd-40-60k",
+   "rs485": true
+  },
+  {
+   "name": "GoodWe ESA All-in-one",
+   "kategorie": "Smart Meter",
+   "hersteller": "GoodWe",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/goodwe-esa.html",
+   "slug": "goodwe-esa",
+   "rs485": false
+  },
+  {
+   "name": "SolaX Smart EV Charger X3-HAC-11P",
+   "kategorie": "Wallbox",
+   "hersteller": "SolaX",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/solax-x3-hac.html",
+   "slug": "solax-x3-hac",
+   "rs485": false
+  },
+  {
+   "name": "GoodWe ESA All-in-one",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "GoodWe",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/goodwe-esa.html",
+   "slug": "goodwe-esa",
+   "rs485": false
+  },
+  {
+   "name": "Sofar HYD 29.9-60K-T1",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Sofar",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sofar-hyd-40-60k.html",
+   "slug": "sofar-hyd-40-60k",
+   "rs485": true
+  },
+  {
+   "name": "Sigenergy Sigen Hybrid",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Sigenergy",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sigenergy.html",
+   "slug": "sigenergy",
+   "rs485": false
+  },
+  {
+   "name": "Sofar HYD 5-20KTL-3PH",
+   "kategorie": "Smart Meter",
+   "hersteller": "Sofar",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sofar-hyd-5-20ktl.html",
+   "slug": "sofar-hyd-5-20ktl",
+   "rs485": false
+  },
+  {
+   "name": "Sofar HYD 29.9-60K-T1",
+   "kategorie": "Smart Meter",
+   "hersteller": "Sofar",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/sofar-hyd-40-60k.html",
+   "slug": "sofar-hyd-40-60k",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Pill",
+   "kategorie": "Temperaturmessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-pill.html",
+   "slug": "shelly-pill",
+   "rs485": false
+  },
+  {
+   "name": "HomeWizard P1 Gateway",
+   "kategorie": "Wechselrichter",
+   "hersteller": "HomeWizard",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/homewizard-p1.html",
+   "slug": "homewizard-p1",
+   "rs485": false
+  },
+  {
+   "name": "HomeWizard P1 Gateway",
+   "kategorie": "Smart Meter",
+   "hersteller": "HomeWizard",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/homewizard-p1.html",
+   "slug": "homewizard-p1",
+   "rs485": false
+  },
+  {
+   "name": "HomeWizard P1 Gateway",
+   "kategorie": "Energiemessung",
+   "hersteller": "HomeWizard",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/homewizard-p1.html",
+   "slug": "homewizard-p1",
+   "rs485": false
+  },
+  {
+   "name": "Charge Amps Dawn (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "Charge Amps",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "Fronius Verto",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fronius-verto-modbus.html",
+   "slug": "fronius-verto-modbus",
+   "rs485": false
+  },
+  {
+   "name": "Fronius Verto Plus",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fronius-verto-modbus.html",
+   "slug": "fronius-verto-modbus",
+   "rs485": false
+  },
+  {
+   "name": "Fronius Verto Plus",
+   "kategorie": "Smart Meter",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fronius-verto-modbus.html",
+   "slug": "fronius-verto-modbus",
+   "rs485": false
+  },
+  {
+   "name": "Fronius Verto Plus",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fronius-verto-modbus.html",
+   "slug": "fronius-verto-modbus",
+   "rs485": false
+  },
+  {
+   "name": "Zaptec Go 2 (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "Zaptec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "Fronius Argeno",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fronius-argeno.html",
+   "slug": "fronius-argeno",
+   "rs485": false
+  },
+  {
+   "name": "EcoFlow Power Ocean",
+   "kategorie": "Wechselrichter",
+   "hersteller": "EcoFlow",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ecoflow-powerocean.html",
+   "slug": "ecoflow-powerocean",
+   "rs485": false
+  },
+  {
+   "name": "EcoFlow Ocean 2",
+   "kategorie": "Wechselrichter",
+   "hersteller": "EcoFlow",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ecoflow-ocean2.html",
+   "slug": "ecoflow-ocean2",
+   "rs485": false
+  },
+  {
+   "name": "EcoFlow Power Ocean",
+   "kategorie": "Smart Meter",
+   "hersteller": "EcoFlow",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ecoflow-powerocean.html",
+   "slug": "ecoflow-powerocean",
+   "rs485": false
+  },
+  {
+   "name": "EcoFlow Ocean 2",
+   "kategorie": "Smart Meter",
+   "hersteller": "EcoFlow",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ecoflow-ocean2.html",
+   "slug": "ecoflow-ocean2",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Cloud Plug Serie",
+   "kategorie": "Smart Plug",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-cloud-plug.html",
+   "slug": "shelly-cloud-plug",
+   "rs485": false
+  },
+  {
+   "name": "EcoFlow Power Ocean",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "EcoFlow",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ecoflow-powerocean.html",
+   "slug": "ecoflow-powerocean",
+   "rs485": false
+  },
+  {
+   "name": "EcoFlow Ocean 2",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "EcoFlow",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ecoflow-ocean2.html",
+   "slug": "ecoflow-ocean2",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Shelly Cloud 3EM Serie",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-cloud-3em.html",
+   "slug": "shelly-cloud-3em",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Cloud 3EM Serie",
+   "kategorie": "Smart Meter",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-cloud-3em.html",
+   "slug": "shelly-cloud-3em",
+   "rs485": false
+  },
+  {
+   "name": "Zaptec Go (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "Zaptec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "Zaptec Home/Pro (OCPP)",
+   "kategorie": "Wallbox",
+   "hersteller": "Zaptec",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/ocpp-ladestation.html",
+   "slug": "ocpp-ladestation",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Cloud PowerStrip Serie",
+   "kategorie": "Smart Plug",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-cloud-powerstrip.html",
+   "slug": "shelly-cloud-powerstrip",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Cloud 1 Serie",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-cloud-1.html",
+   "slug": "shelly-cloud-1",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Cloud 2 Serie",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-cloud-2.html",
+   "slug": "shelly-cloud-2",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Cloud 3 Serie",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-cloud-3.html",
+   "slug": "shelly-cloud-3",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Cloud 4 Serie",
+   "kategorie": "Schalter / Relais",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-cloud-4.html",
+   "slug": "shelly-cloud-4",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Cloud Plug EM Serie",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-cloud-em.html",
+   "slug": "shelly-cloud-em",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Cloud 3EM Serie",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-cloud-3em.html",
+   "slug": "shelly-cloud-3em",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Cloud EM Serie",
+   "kategorie": "Energiemessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-cloud-em.html",
+   "slug": "shelly-cloud-em",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Cloud H&T",
+   "kategorie": "Temperaturmessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-cloud-ht.html",
+   "slug": "shelly-cloud-ht",
+   "rs485": false
+  },
+  {
+   "name": "Produktionsmessung Eaton EMD3P-CT63",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Eaton",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/eaton-emd3p-ct63.html",
+   "slug": "eaton-emd3p-ct63",
+   "rs485": false
+  },
+  {
+   "name": "Eaton EMD3P-CT63",
+   "kategorie": "Smart Meter",
+   "hersteller": "Eaton",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/eaton-emd3p-ct63.html",
+   "slug": "eaton-emd3p-ct63",
+   "rs485": false
+  },
+  {
+   "name": "Eaton EMD3P-CT63",
+   "kategorie": "Energiemessung",
+   "hersteller": "Eaton",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/eaton-emd3p-ct63.html",
+   "slug": "eaton-emd3p-ct63",
+   "rs485": false
+  },
+  {
+   "name": "TQ-Systems EM420, MU100, SU100",
+   "kategorie": "Smart Meter",
+   "hersteller": "TQ-Systems",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/tq-systems-em420.html",
+   "slug": "tq-systems-em420",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Temperatur Messung",
+   "kategorie": "Temperaturmessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-temperatur.html",
+   "slug": "shelly-temperatur",
+   "rs485": false
+  },
+  {
+   "name": "Shelly Cloud Temperatur Messung",
+   "kategorie": "Temperaturmessung",
+   "hersteller": "Shelly",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/shelly-cloud-temperatur.html",
+   "slug": "shelly-cloud-temperatur",
+   "rs485": false
+  },
+  {
+   "name": "Fronius Symo",
+   "kategorie": "Wechselrichter",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fronius-symo-modbus.html",
+   "slug": "fronius-symo-modbus",
+   "rs485": false
+  },
+  {
+   "name": "Fronius Symo",
+   "kategorie": "Smart Meter",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fronius-symo-modbus.html",
+   "slug": "fronius-symo-modbus",
+   "rs485": false
+  },
+  {
+   "name": "Fronius Symo",
+   "kategorie": "Speicher / Batterie",
+   "hersteller": "Fronius",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/fronius-symo-modbus.html",
+   "slug": "fronius-symo-modbus",
+   "rs485": false
+  },
+  {
+   "name": "Buderus Logatherm WLW186i AR",
+   "kategorie": "Wärmepumpe",
+   "hersteller": "Buderus",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/buderus-mx400.html",
+   "slug": "buderus-mx400",
+   "rs485": false
+  },
+  {
+   "name": "LG Therma V R290",
+   "kategorie": "Wärmepumpe",
+   "hersteller": "LG",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/lg-therma-v-rtu.html",
+   "slug": "lg-therma-v-rtu",
+   "rs485": true
+  },
+  {
+   "name": "LG Therma V R32",
+   "kategorie": "Wärmepumpe",
+   "hersteller": "LG",
+   "anleitung": "https://anisarioua-glitch.github.io/Kompatibilit-t/anleitungen/lg-therma-v-rtu.html",
+   "slug": "lg-therma-v-rtu",
+   "rs485": true
+  }
+ ]
+}
